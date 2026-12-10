@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-09 03:47 UTC",
+  "last_updated": "2026-12-10 07:40 UTC",
   "repos": {
     "givenge/reader-rust": {
       "metadata": {
@@ -7,7 +7,7 @@
         "name": "reader-rust",
         "owner": "givenge",
         "description": "基于reader重构 Rust 版 reader 服务端",
-        "stars": 124,
+        "stars": 125,
         "language": "Rust",
         "url": "https://github.com/givenge/reader-rust",
         "homepage": "https://givenge.github.io/reader-rust/",
@@ -16,7 +16,7 @@
           "vue"
         ],
         "pushed_at": "2026-08-18T00:53:50Z",
-        "updated_at": "2026-11-24T15:51:18Z",
+        "updated_at": "2026-12-09T08:39:37Z",
         "starred_at": "2026-04-20T15:33:04Z"
       },
       "summary": {
@@ -44,7 +44,7 @@
         "name": "get-shit-done",
         "owner": "gsd-build",
         "description": "A light-weight and powerful meta-prompting, context engineering and spec-driven development system for Claude Code by TÂCHES.",
-        "stars": 64072,
+        "stars": 64067,
         "language": "JavaScript",
         "url": "https://github.com/gsd-build/get-shit-done",
         "homepage": "",
@@ -55,7 +55,7 @@
           "spec-driven-development"
         ],
         "pushed_at": "2026-05-31T17:46:54Z",
-        "updated_at": "2026-12-09T02:34:00Z",
+        "updated_at": "2026-12-10T06:53:16Z",
         "starred_at": "2026-03-25T19:32:57Z"
       },
       "summary": {
@@ -83,7 +83,7 @@
         "name": "MicroWARP",
         "owner": "ccbkkb",
         "description": "🚀 An 800KB RAM ultra-lightweight Cloudflare WARP SOCKS5 proxy in Docker. 仅需 800KB 内存的纯内核态 Cloudflare WARP 代理 - Docker",
-        "stars": 1480,
+        "stars": 1481,
         "language": "Shell",
         "url": "https://github.com/ccbkkb/MicroWARP",
         "homepage": "",
@@ -101,7 +101,7 @@
           "zero-trust"
         ],
         "pushed_at": "2026-09-04T12:13:00Z",
-        "updated_at": "2026-12-08T00:24:10Z",
+        "updated_at": "2026-12-09T11:40:02Z",
         "starred_at": "2026-03-29T16:16:03Z"
       },
       "summary": {
@@ -129,13 +129,13 @@
         "name": "ShichiZip",
         "owner": "idawnlight",
         "description": "The 7-Zip derivative intended for macOS",
-        "stars": 1015,
+        "stars": 1014,
         "language": "Swift",
         "url": "https://github.com/idawnlight/ShichiZip",
         "homepage": "",
         "topics": [],
         "pushed_at": "2026-11-27T06:51:40Z",
-        "updated_at": "2026-12-07T14:52:32Z",
+        "updated_at": "2026-12-09T11:43:04Z",
         "starred_at": "2026-04-11T18:06:50Z"
       },
       "summary": {
@@ -208,7 +208,7 @@
         "name": "superpowers",
         "owner": "obra",
         "description": "An agentic skills framework & software development methodology that works.",
-        "stars": 335092,
+        "stars": 335666,
         "language": "Shell",
         "url": "https://github.com/obra/superpowers",
         "homepage": "",
@@ -222,8 +222,8 @@
           "subagent-driven-development",
           "superpowers"
         ],
-        "pushed_at": "2026-12-08T22:02:13Z",
-        "updated_at": "2026-12-09T03:46:37Z",
+        "pushed_at": "2026-12-10T07:38:03Z",
+        "updated_at": "2026-12-10T07:37:16Z",
         "starred_at": "2026-03-25T19:32:56Z"
       },
       "summary": {
@@ -256,7 +256,7 @@
         "url": "https://github.com/iblogc/GithubStarsIndex",
         "homepage": "https://stars.iblogc.com",
         "topics": [],
-        "pushed_at": "2026-12-09T03:45:28Z",
+        "pushed_at": "2026-12-10T07:38:26Z",
         "updated_at": "2026-12-01T11:34:42Z",
         "starred_at": "2026-03-20T20:27:34Z"
       },
@@ -291,7 +291,7 @@
         "homepage": "",
         "topics": [],
         "pushed_at": "2026-04-20T09:57:53Z",
-        "updated_at": "2026-12-08T22:42:31Z",
+        "updated_at": "2026-12-09T13:00:17Z",
         "starred_at": "2026-03-25T17:07:40Z"
       },
       "summary": {
@@ -319,7 +319,7 @@
         "name": "CodexPotter",
         "owner": "breezewish",
         "description": "A better /goal",
-        "stars": 636,
+        "stars": 638,
         "language": "JavaScript",
         "url": "https://github.com/breezewish/CodexPotter",
         "homepage": "",
@@ -333,7 +333,7 @@
           "ralph-wiggum"
         ],
         "pushed_at": "2026-09-01T14:41:13Z",
-        "updated_at": "2026-12-04T05:42:07Z",
+        "updated_at": "2026-12-09T11:59:49Z",
         "starred_at": "2026-04-15T11:27:19Z"
       },
       "summary": {
@@ -473,7 +473,7 @@
         "name": "omlx",
         "owner": "jundot",
         "description": "LLM inference server with continuous batching & SSD caching for Apple Silicon — managed from the macOS menu bar",
-        "stars": 25180,
+        "stars": 25314,
         "language": "Python",
         "url": "https://github.com/jundot/omlx",
         "homepage": "https://omlx.ai",
@@ -485,8 +485,8 @@
           "mlx",
           "openai-api"
         ],
-        "pushed_at": "2026-12-08T23:38:20Z",
-        "updated_at": "2026-12-09T03:37:18Z",
+        "pushed_at": "2026-12-10T07:38:10Z",
+        "updated_at": "2026-12-10T07:34:15Z",
         "starred_at": "2026-03-09T12:00:30Z"
       },
       "summary": {
@@ -584,13 +584,13 @@
         "name": "LDStatusPro",
         "owner": "caigg188",
         "description": "一款功能强大的 Linux.do 社区增强工具以及相关综合服务开源项目。包含论坛辅助脚本、LD 士多前端源码、LDStatusPro官网源码等。",
-        "stars": 1286,
+        "stars": 1288,
         "language": "Vue",
         "url": "https://github.com/caigg188/LDStatusPro",
         "homepage": "https://ldspro.qzz.io/",
         "topics": [],
         "pushed_at": "2026-12-03T06:32:37Z",
-        "updated_at": "2026-12-09T01:54:51Z",
+        "updated_at": "2026-12-10T04:50:20Z",
         "starred_at": "2026-01-31T14:28:18Z"
       },
       "summary": {
@@ -623,8 +623,8 @@
         "url": "https://github.com/gaboolic/rime-frost",
         "homepage": "https://github.com/gaboolic/moqi-im-windows",
         "topics": [],
-        "pushed_at": "2026-12-09T02:02:37Z",
-        "updated_at": "2026-12-09T03:14:20Z",
+        "pushed_at": "2026-12-10T04:05:40Z",
+        "updated_at": "2026-12-10T06:12:08Z",
         "starred_at": "2026-02-27T12:08:54Z"
       },
       "summary": {
@@ -652,13 +652,13 @@
         "name": "warp-docker",
         "owner": "cmj2002",
         "description": "Run Cloudflare WARP in Docker.",
-        "stars": 1064,
+        "stars": 1065,
         "language": "Shell",
         "url": "https://github.com/cmj2002/warp-docker",
         "homepage": "",
         "topics": [],
         "pushed_at": "2026-08-01T13:38:08Z",
-        "updated_at": "2026-12-08T17:04:36Z",
+        "updated_at": "2026-12-10T06:45:07Z",
         "starred_at": "2026-01-17T15:33:12Z"
       },
       "summary": {
@@ -699,7 +699,7 @@
           "ntfsformac",
           "ntfstool"
         ],
-        "pushed_at": "2026-11-29T10:51:41Z",
+        "pushed_at": "2026-12-09T16:25:08Z",
         "updated_at": "2026-12-08T18:04:28Z",
         "starred_at": "2026-01-15T05:22:01Z"
       },
@@ -728,13 +728,13 @@
         "name": "MTranServer",
         "owner": "xxnuo",
         "description": "Ultra-fast, lightweight, self-hosted offline translation server supporting NMT & LLM architectures (tailored for Firefox NMT & Hy-MT3 models), driven by a blazing-fast C++ engine and native cross-platform, multi-hardware acceleration. 极速、低资源占用、私有部署离线翻译服务器，兼容机器翻译与大语言模型双架构（当前专属适配 Firefox 机器翻译与 Hy-MT3 模型），由超高速 C++ 引擎驱动，具备原生跨平台多硬件加速能力。",
-        "stars": 4772,
+        "stars": 4774,
         "language": "C++",
         "url": "https://github.com/xxnuo/MTranServer",
         "homepage": "",
         "topics": [],
         "pushed_at": "2026-12-04T05:28:23Z",
-        "updated_at": "2026-12-09T01:03:32Z",
+        "updated_at": "2026-12-10T01:17:35Z",
         "starred_at": "2026-01-09T06:08:54Z"
       },
       "summary": {
@@ -762,7 +762,7 @@
         "name": "notepad4",
         "owner": "zufuliu",
         "description": "Notepad4 (Notepad2⨯2, Notepad2++) is a light-weight Scintilla based text editor for Windows with syntax highlighting, code folding, auto-completion and API list for many programming languages and documents, bundled with file browser plugin matepath.",
-        "stars": 5155,
+        "stars": 5156,
         "language": "C++",
         "url": "https://github.com/zufuliu/notepad4",
         "homepage": "",
@@ -778,8 +778,8 @@
           "scintilla",
           "syntax-highlighting"
         ],
-        "pushed_at": "2026-12-08T09:48:14Z",
-        "updated_at": "2026-12-09T03:33:00Z",
+        "pushed_at": "2026-12-09T11:20:35Z",
+        "updated_at": "2026-12-10T01:50:02Z",
         "starred_at": "2025-12-31T07:41:46Z"
       },
       "summary": {
@@ -807,7 +807,7 @@
         "name": "koreader",
         "owner": "koreader",
         "description": "An ebook reader application supporting PDF, DjVu, EPUB, FB2 and many more formats, running on Cervantes, Kindle, Kobo, PocketBook and Android devices",
-        "stars": 31698,
+        "stars": 31725,
         "language": "Lua",
         "url": "https://github.com/koreader/koreader",
         "homepage": "http://koreader.rocks/",
@@ -833,8 +833,8 @@
           "remarkable-tablet",
           "ubuntu-touch"
         ],
-        "pushed_at": "2026-12-09T02:58:10Z",
-        "updated_at": "2026-12-09T01:40:00Z",
+        "pushed_at": "2026-12-10T06:59:26Z",
+        "updated_at": "2026-12-10T07:19:57Z",
         "starred_at": "2025-10-10T07:15:34Z"
       },
       "summary": {
@@ -896,7 +896,7 @@
         "name": "so-novel",
         "owner": "freeok",
         "description": "小说下载｜网文下载 | 网络小说",
-        "stars": 9275,
+        "stars": 9287,
         "language": "Java",
         "url": "https://github.com/freeok/so-novel",
         "homepage": "",
@@ -910,7 +910,7 @@
           "tui"
         ],
         "pushed_at": "2026-11-24T18:54:40Z",
-        "updated_at": "2026-12-09T03:28:44Z",
+        "updated_at": "2026-12-10T06:46:47Z",
         "starred_at": "2025-06-30T19:34:23Z"
       },
       "summary": {
@@ -975,13 +975,13 @@
         "name": "lnmp",
         "owner": "moeYuiYui",
         "description": "LNMP一键安装包是一个用Linux Shell编写的可以为CentOS/RHEL/Fedora/Aliyun/Amazon、Debian/Ubuntu/Raspbian/Deepin/Mint Linux VPS或独立主机安装LNMP(Nginx/MySQL/PHP)、LNMPA(Nginx/MySQL/PHP/Apache)、LAMP(Apache/MySQL/PHP)生产环境的Shell程序。",
-        "stars": 131,
+        "stars": 130,
         "language": "Shell",
         "url": "https://github.com/moeYuiYui/lnmp",
         "homepage": "https://lnmp.org",
         "topics": [],
         "pushed_at": "2024-09-16T19:18:08Z",
-        "updated_at": "2026-12-07T01:56:39Z",
+        "updated_at": "2026-12-09T07:32:14Z",
         "starred_at": "2024-08-28T13:49:02Z"
       },
       "summary": {
@@ -1009,7 +1009,7 @@
         "name": "work_crawler",
         "owner": "kanasimi",
         "description": "Download comics novels 小说漫画下载工具 小説漫画のダウンローダ 小說漫畫下載:腾讯漫画 大角虫漫画 有妖气 咪咕 SF漫画 哦漫画 看漫画 漫画柜 汗汗酷漫 動漫伊甸園 快看漫画 微博动漫 733动漫网 大古漫画网 漫画DB 無限動漫 動漫狂 卡推漫画 动漫之家 动漫屋 古风漫画网 36漫画网 亲亲漫画网 乙女漫画 webtoons 咚漫 ニコニコ静画 ComicWalker ヤングエースUP モアイ pixivコミック サイコミ;アルファポリス カクヨム ハーメルン 小説家になろう 起点中文网 八一中文网 顶点小说 落霞小说网 努努书坊 笔趣阁→epub.",
-        "stars": 4423,
+        "stars": 4426,
         "language": "JavaScript",
         "url": "https://github.com/kanasimi/work_crawler",
         "homepage": "",
@@ -1030,7 +1030,7 @@
           "webcomics"
         ],
         "pushed_at": "2026-10-12T22:29:41Z",
-        "updated_at": "2026-12-08T16:40:42Z",
+        "updated_at": "2026-12-10T06:50:07Z",
         "starred_at": "2025-06-30T19:37:24Z"
       },
       "summary": {
@@ -1151,7 +1151,7 @@
           "tv"
         ],
         "pushed_at": "2025-02-28T03:03:17Z",
-        "updated_at": "2026-12-09T01:30:53Z",
+        "updated_at": "2026-12-10T06:49:03Z",
         "starred_at": "2024-02-04T06:43:28Z"
       },
       "summary": {
@@ -1211,7 +1211,7 @@
         "name": "WeChatMsg",
         "owner": "LC044",
         "description": "",
-        "stars": 42382,
+        "stars": 42387,
         "language": "N/A",
         "url": "https://github.com/LC044/WeChatMsg",
         "homepage": "",
@@ -1222,7 +1222,7 @@
           "wechat"
         ],
         "pushed_at": "2025-12-30T13:31:16Z",
-        "updated_at": "2026-12-09T00:57:45Z",
+        "updated_at": "2026-12-10T06:18:47Z",
         "starred_at": "2024-01-15T17:41:55Z"
       },
       "summary": {
@@ -1294,7 +1294,7 @@
         "name": "WindTerm",
         "owner": "kingToolbox",
         "description": "A professional cross-platform SSH/Sftp/Shell/Telnet/Tmux/Serial terminal.",
-        "stars": 32837,
+        "stars": 32847,
         "language": "C",
         "url": "https://github.com/kingToolbox/WindTerm",
         "homepage": "https://kingtoolbox.github.io",
@@ -1321,7 +1321,7 @@
           "zmodem"
         ],
         "pushed_at": "2025-03-11T19:12:09Z",
-        "updated_at": "2026-12-09T03:06:21Z",
+        "updated_at": "2026-12-10T07:21:01Z",
         "starred_at": "2024-02-17T17:51:35Z"
       },
       "summary": {
@@ -1423,7 +1423,7 @@
         "homepage": "",
         "topics": [],
         "pushed_at": "2025-06-10T07:57:47Z",
-        "updated_at": "2026-12-08T22:46:14Z",
+        "updated_at": "2026-12-09T15:35:25Z",
         "starred_at": "2023-12-11T07:14:16Z"
       },
       "summary": {
@@ -1451,13 +1451,13 @@
         "name": "3D-Printer",
         "owner": "Diyshift",
         "description": "Voron Stuff",
-        "stars": 705,
+        "stars": 706,
         "language": "N/A",
         "url": "https://github.com/Diyshift/3D-Printer",
         "homepage": "",
         "topics": [],
         "pushed_at": "2026-09-04T21:28:40Z",
-        "updated_at": "2026-12-03T22:25:17Z",
+        "updated_at": "2026-12-09T20:02:44Z",
         "starred_at": "2023-09-04T21:42:39Z"
       },
       "summary": {
@@ -1485,7 +1485,7 @@
         "name": "uptime-kuma",
         "owner": "louislam",
         "description": "A fancy self-hosted monitoring tool",
-        "stars": 95358,
+        "stars": 95392,
         "language": "JavaScript",
         "url": "https://github.com/louislam/uptime-kuma",
         "homepage": "https://uptime.kuma.pet",
@@ -1503,8 +1503,8 @@
           "webapp",
           "websocket"
         ],
-        "pushed_at": "2026-12-09T00:04:28Z",
-        "updated_at": "2026-12-09T03:36:56Z",
+        "pushed_at": "2026-12-10T00:05:25Z",
+        "updated_at": "2026-12-10T07:24:13Z",
         "starred_at": "2023-12-18T19:22:43Z"
       },
       "summary": {
@@ -1532,7 +1532,7 @@
         "name": "FileCodeBox",
         "owner": "vastsa",
         "description": "文件快递柜-匿名口令分享文本，文件，像拿快递一样取文件（FileCodeBox - File Express Cabinet - Anonymous Passcode Sharing Text, Files, Like Taking Express Delivery for Files）",
-        "stars": 8862,
+        "stars": 8868,
         "language": "Python",
         "url": "https://github.com/vastsa/FileCodeBox",
         "homepage": "https://fcb-docs.aiuo.net/",
@@ -1545,8 +1545,8 @@
           "tool",
           "vue"
         ],
-        "pushed_at": "2026-12-02T14:51:28Z",
-        "updated_at": "2026-12-09T02:40:55Z",
+        "pushed_at": "2026-12-10T04:05:29Z",
+        "updated_at": "2026-12-10T07:34:37Z",
         "starred_at": "2024-01-10T05:50:13Z"
       },
       "summary": {
@@ -1574,7 +1574,7 @@
         "name": "gkd",
         "owner": "gkd-kit",
         "description": "基于无障碍，高级选择器，订阅规则的自定义屏幕点击安卓应用 | An Android APP with custom screen tapping based on Accessibility, Advanced Selectors, and Subscription Rules",
-        "stars": 46053,
+        "stars": 46134,
         "language": "Kotlin",
         "url": "https://github.com/gkd-kit/gkd",
         "homepage": "https://gkd.li",
@@ -1592,7 +1592,7 @@
           "webassembly"
         ],
         "pushed_at": "2026-11-13T07:36:02Z",
-        "updated_at": "2026-12-09T03:03:41Z",
+        "updated_at": "2026-12-10T07:28:16Z",
         "starred_at": "2023-09-02T17:35:30Z"
       },
       "summary": {
@@ -1620,7 +1620,7 @@
         "name": "NTrace-core",
         "owner": "nxtrace",
         "description": "NextTrace, an open source visual route tracking CLI tool",
-        "stars": 8408,
+        "stars": 8410,
         "language": "Go",
         "url": "https://github.com/nxtrace/NTrace-core",
         "homepage": "https://www.nxtrace.org",
@@ -1638,7 +1638,7 @@
           "utility"
         ],
         "pushed_at": "2026-12-06T09:31:47Z",
-        "updated_at": "2026-12-08T22:41:50Z",
+        "updated_at": "2026-12-09T09:29:04Z",
         "starred_at": "2023-08-31T11:48:51Z"
       },
       "summary": {
@@ -1666,7 +1666,7 @@
         "name": "Jsjiemi",
         "owner": "NXY666",
         "description": "基于正则匹配的 JavaScript 解密工具。请务必遵守开源协议，不得用于非法或商业用途。",
-        "stars": 714,
+        "stars": 713,
         "language": "JavaScript",
         "url": "https://github.com/NXY666/Jsjiemi",
         "homepage": "",
@@ -1676,7 +1676,7 @@
           "jsjiemi"
         ],
         "pushed_at": "2024-03-15T10:52:41Z",
-        "updated_at": "2026-12-03T18:42:11Z",
+        "updated_at": "2026-12-09T11:17:28Z",
         "starred_at": "2023-08-27T14:58:05Z"
       },
       "summary": {
@@ -1743,13 +1743,13 @@
         "name": "reader",
         "owner": "hectorqin",
         "description": "",
-        "stars": 11128,
+        "stars": 11129,
         "language": "TypeScript",
         "url": "https://github.com/hectorqin/reader",
         "homepage": "",
         "topics": [],
         "pushed_at": "2026-12-06T23:37:06Z",
-        "updated_at": "2026-12-09T03:19:33Z",
+        "updated_at": "2026-12-09T16:48:26Z",
         "starred_at": "2022-12-31T19:10:15Z"
       },
       "summary": {
@@ -1777,7 +1777,7 @@
         "name": "TrackersListCollection",
         "owner": "XIU2",
         "description": "🎈 Updated daily! A list of popular BitTorrent Trackers! / 每天更新！全网热门 BT Tracker 列表！",
-        "stars": 32517,
+        "stars": 32528,
         "language": "N/A",
         "url": "https://github.com/XIU2/TrackersListCollection",
         "homepage": "https://trackerslist.com",
@@ -1794,8 +1794,8 @@
           "trackerslist",
           "utorrent"
         ],
-        "pushed_at": "2026-12-09T00:11:08Z",
-        "updated_at": "2026-12-09T00:51:08Z",
+        "pushed_at": "2026-12-10T00:12:38Z",
+        "updated_at": "2026-12-10T04:54:39Z",
         "starred_at": "2022-12-30T16:41:05Z"
       },
       "summary": {
@@ -1823,13 +1823,13 @@
         "name": "Natter",
         "owner": "MikeWang000000",
         "description": "Expose your TCP/UDP port behind full-cone NAT to the Internet.",
-        "stars": 2224,
+        "stars": 2225,
         "language": "Python",
         "url": "https://github.com/MikeWang000000/Natter",
         "homepage": "",
         "topics": [],
         "pushed_at": "2025-10-25T19:43:47Z",
-        "updated_at": "2026-12-06T09:12:58Z",
+        "updated_at": "2026-12-09T07:50:35Z",
         "starred_at": "2022-12-05T18:42:37Z"
       },
       "summary": {
@@ -1857,13 +1857,13 @@
         "name": "notion-zh_CN",
         "owner": "Reamd7",
         "description": "notion 中文化",
-        "stars": 6959,
+        "stars": 6958,
         "language": "JavaScript",
         "url": "https://github.com/Reamd7/notion-zh_CN",
         "homepage": "",
         "topics": [],
         "pushed_at": "2024-04-27T04:47:53Z",
-        "updated_at": "2026-12-05T04:50:57Z",
+        "updated_at": "2026-12-09T08:44:04Z",
         "starred_at": "2021-10-01T16:02:18Z"
       },
       "summary": {
@@ -2006,7 +2006,7 @@
         "name": "nali",
         "owner": "zu1k",
         "description": "An offline tool for querying IP geographic information and CDN provider. 一个查询IP地理信息和CDN服务提供商的离线终端工具.",
-        "stars": 4106,
+        "stars": 4107,
         "language": "Go",
         "url": "https://github.com/zu1k/nali",
         "homepage": "https://github.com/zu1k/nali",
@@ -2027,7 +2027,7 @@
           "zx-ipv6"
         ],
         "pushed_at": "2026-11-01T02:52:39Z",
-        "updated_at": "2026-11-30T17:16:27Z",
+        "updated_at": "2026-12-10T05:57:19Z",
         "starred_at": "2021-04-15T14:59:02Z"
       },
       "summary": {
@@ -2057,7 +2057,7 @@
         "name": "ant-design",
         "owner": "ant-design",
         "description": "An enterprise-class UI design language and React UI library",
-        "stars": 100532,
+        "stars": 100538,
         "language": "TypeScript",
         "url": "https://github.com/ant-design/ant-design",
         "homepage": "https://ant.design",
@@ -2070,8 +2070,8 @@
           "ui-kit",
           "ui-library"
         ],
-        "pushed_at": "2026-12-08T21:25:34Z",
-        "updated_at": "2026-12-09T03:45:38Z",
+        "pushed_at": "2026-12-10T01:47:10Z",
+        "updated_at": "2026-12-10T07:12:06Z",
         "starred_at": "2021-05-16T00:07:19Z"
       },
       "summary": {
@@ -2171,7 +2171,7 @@
         "name": "WeChatTweak",
         "owner": "sunnyyoung",
         "description": "A command-line tool for tweaking WeChat - 首款微信 macOS 客户端撤回拦截与多开 🔨",
-        "stars": 13833,
+        "stars": 13834,
         "language": "Swift",
         "url": "https://github.com/sunnyyoung/WeChatTweak",
         "homepage": "https://www.tweaks.app",
@@ -2198,7 +2198,7 @@
           "weixin-tweak"
         ],
         "pushed_at": "2026-02-08T13:28:22Z",
-        "updated_at": "2026-12-08T14:19:40Z",
+        "updated_at": "2026-12-09T23:22:19Z",
         "starred_at": "2021-03-10T11:00:18Z"
       },
       "summary": {
@@ -2226,7 +2226,7 @@
         "name": "RevokeMsgPatcher",
         "owner": "huiyadanli",
         "description": ":trollface: A hex editor for WeChat/QQ/TIM - PC版微信/QQ/TIM防撤回补丁（我已经看到了，撤回也没用了）",
-        "stars": 39585,
+        "stars": 39601,
         "language": "C#",
         "url": "https://github.com/huiyadanli/RevokeMsgPatcher",
         "homepage": "",
@@ -2243,7 +2243,7 @@
           "windows"
         ],
         "pushed_at": "2026-11-17T06:18:04Z",
-        "updated_at": "2026-12-09T03:17:19Z",
+        "updated_at": "2026-12-10T06:40:16Z",
         "starred_at": "2021-03-10T11:00:28Z"
       },
       "summary": {
@@ -2271,7 +2271,7 @@
         "name": "WeChatExtension-ForMac",
         "owner": "MustangYM",
         "description": "A plugin for Mac WeChat",
-        "stars": 22480,
+        "stars": 22479,
         "language": "Objective-C",
         "url": "https://github.com/MustangYM/WeChatExtension-ForMac",
         "homepage": "",
@@ -2284,7 +2284,7 @@
           "weixin-plugin"
         ],
         "pushed_at": "2025-02-13T21:53:57Z",
-        "updated_at": "2026-12-09T03:07:55Z",
+        "updated_at": "2026-12-10T06:17:36Z",
         "starred_at": "2021-03-10T11:00:43Z"
       },
       "summary": {
@@ -2312,13 +2312,13 @@
         "name": "rime",
         "owner": "ssnhd",
         "description": "Rime Squirrel 鼠须管配置文件（朙月拼音、小鹤双拼、自然码双拼）",
-        "stars": 3527,
+        "stars": 3526,
         "language": "Lua",
         "url": "https://github.com/ssnhd/rime",
         "homepage": "",
         "topics": [],
         "pushed_at": "2026-03-22T12:25:31Z",
-        "updated_at": "2026-12-08T02:40:30Z",
+        "updated_at": "2026-12-09T08:21:17Z",
         "starred_at": "2021-02-04T10:24:55Z"
       },
       "summary": {
@@ -2380,7 +2380,7 @@
         "name": "goindex-theme-acrou",
         "owner": "Achrou",
         "description": "This is a goindex theme.一个goindex的扩展主题。",
-        "stars": 1576,
+        "stars": 1575,
         "language": "JavaScript",
         "url": "https://github.com/Achrou/goindex-theme-acrou",
         "homepage": "https://ossdev.node6.workers.dev/",
@@ -2393,7 +2393,7 @@
           "google-drive"
         ],
         "pushed_at": "2024-08-03T03:06:26Z",
-        "updated_at": "2026-12-09T00:53:48Z",
+        "updated_at": "2026-12-09T11:17:17Z",
         "starred_at": "2020-10-06T11:31:10Z"
       },
       "summary": {
@@ -2421,7 +2421,7 @@
         "name": "MadelineProto",
         "owner": "danog",
         "description": "Async PHP client API for the telegram MTProto protocol",
-        "stars": 3576,
+        "stars": 3575,
         "language": "PHP",
         "url": "https://github.com/danog/MadelineProto",
         "homepage": "https://docs.madelineproto.xyz",
@@ -2447,7 +2447,7 @@
           "voip"
         ],
         "pushed_at": "2026-12-07T10:43:48Z",
-        "updated_at": "2026-12-08T12:58:49Z",
+        "updated_at": "2026-12-10T06:13:42Z",
         "starred_at": "2020-10-11T12:50:28Z"
       },
       "summary": {
@@ -2658,7 +2658,7 @@
         "name": "BookStack",
         "owner": "BookStackApp",
         "description": "NOW MANAGED ON CODEBERG",
-        "stars": 19162,
+        "stars": 19167,
         "language": "PHP",
         "url": "https://github.com/BookStackApp/BookStack",
         "homepage": "https://codeberg.org/bookstack/bookstack",
@@ -2670,8 +2670,8 @@
           "selfhosted",
           "wiki"
         ],
-        "pushed_at": "2026-12-08T12:17:57Z",
-        "updated_at": "2026-12-09T00:59:49Z",
+        "pushed_at": "2026-12-10T04:31:12Z",
+        "updated_at": "2026-12-10T07:20:36Z",
         "starred_at": "2020-05-02T19:49:24Z"
       },
       "summary": {
@@ -2855,7 +2855,7 @@
         "name": "any-rule",
         "owner": "any86",
         "description": "🦕  常用正则大全, 支持web / vscode / idea / Alfred Workflow多平台",
-        "stars": 8621,
+        "stars": 8622,
         "language": "TypeScript",
         "url": "https://github.com/any86/any-rule",
         "homepage": "https://any-rule.vercel.app/",
@@ -2867,7 +2867,7 @@
           "zheng-ze"
         ],
         "pushed_at": "2024-07-21T05:29:34Z",
-        "updated_at": "2026-12-08T07:42:20Z",
+        "updated_at": "2026-12-09T22:23:30Z",
         "starred_at": "2020-01-07T09:44:58Z"
       },
       "summary": {
@@ -3013,7 +3013,7 @@
         "name": "trackerslist",
         "owner": "ngosang",
         "description": "Updated list of public BitTorrent trackers",
-        "stars": 55956,
+        "stars": 55969,
         "language": "N/A",
         "url": "https://github.com/ngosang/trackerslist",
         "homepage": "https://ngosang.github.io/trackerslist/",
@@ -3034,8 +3034,8 @@
           "webtorrent",
           "ws"
         ],
-        "pushed_at": "2026-12-08T23:09:27Z",
-        "updated_at": "2026-12-09T00:53:34Z",
+        "pushed_at": "2026-12-09T23:09:27Z",
+        "updated_at": "2026-12-10T07:25:45Z",
         "starred_at": "2019-06-09T12:04:57Z"
       },
       "summary": {
@@ -3061,7 +3061,7 @@
         "name": "FictionDown",
         "owner": "ma6254",
         "description": "小说下载|小说爬取|起点|笔趣阁|导出Markdown|导出txt|转换epub|广告过滤|自动校对",
-        "stars": 1076,
+        "stars": 1077,
         "language": "Go",
         "url": "https://github.com/ma6254/FictionDown",
         "homepage": "",
@@ -3075,7 +3075,7 @@
           "spider"
         ],
         "pushed_at": "2025-01-21T06:35:33Z",
-        "updated_at": "2026-12-08T15:38:25Z",
+        "updated_at": "2026-12-09T08:56:18Z",
         "starred_at": "2019-08-31T20:25:50Z"
       },
       "summary": {
@@ -3146,7 +3146,7 @@
         "name": "instantbox",
         "owner": "instantbox",
         "description": "📦 Get a clean, ready-to-go Linux box in seconds.",
-        "stars": 4168,
+        "stars": 4167,
         "language": "Python",
         "url": "https://github.com/instantbox/instantbox",
         "homepage": "",
@@ -3159,7 +3159,7 @@
           "web-shell"
         ],
         "pushed_at": "2024-03-12T06:42:40Z",
-        "updated_at": "2026-12-08T05:17:43Z",
+        "updated_at": "2026-12-09T20:02:53Z",
         "starred_at": "2019-01-16T09:27:43Z"
       },
       "summary": {
@@ -3187,7 +3187,7 @@
         "name": "telegram-sms",
         "owner": "telegram-sms",
         "description": "An SMS-forwarding Robot Running on Your Android Device.",
-        "stars": 1975,
+        "stars": 1976,
         "language": "Kotlin",
         "url": "https://github.com/telegram-sms/telegram-sms",
         "homepage": "https://telegram-sms.com",
@@ -3199,7 +3199,7 @@
           "telegram-bot"
         ],
         "pushed_at": "2026-08-26T06:17:39Z",
-        "updated_at": "2026-12-06T10:40:00Z",
+        "updated_at": "2026-12-09T22:44:50Z",
         "starred_at": "2019-04-11T07:48:29Z"
       },
       "summary": {
@@ -3450,13 +3450,13 @@
         "name": "gdrive-copy",
         "owner": "ericyd",
         "description": "Web app to copy a Google Drive folder",
-        "stars": 1575,
+        "stars": 1574,
         "language": "JavaScript",
         "url": "https://github.com/ericyd/gdrive-copy",
         "homepage": "https://script.google.com/macros/s/AKfycbxbGNGajrxv-HbX2sVY2OTu7yj9VvxlOMOeQblZFuq7rYm7uyo/exec",
         "topics": [],
         "pushed_at": "2023-02-09T15:35:06Z",
-        "updated_at": "2026-11-24T23:09:06Z",
+        "updated_at": "2026-12-09T23:35:21Z",
         "starred_at": "2018-03-26T06:55:58Z"
       },
       "summary": {
@@ -3563,13 +3563,13 @@
         "name": "ShanaEncoder",
         "owner": "1265578519",
         "description": "ShanaEncoder，最强的视频压制软件，支持CPU和GPU同时工作，速度快，清晰度高，B站指定压制工具",
-        "stars": 2681,
+        "stars": 2682,
         "language": "N/A",
         "url": "https://github.com/1265578519/ShanaEncoder",
         "homepage": "http://bbs.itzmx.com/thread-7413-1-1.html",
         "topics": [],
         "pushed_at": "2025-02-09T18:18:57Z",
-        "updated_at": "2026-12-07T04:54:30Z",
+        "updated_at": "2026-12-10T06:46:09Z",
         "starred_at": "2018-03-23T17:34:36Z"
       },
       "summary": {
@@ -3597,7 +3597,7 @@
         "name": "outline",
         "owner": "outline",
         "description": "The fastest knowledge base for growing teams. Beautiful, realtime collaborative, feature packed, and markdown compatible.",
-        "stars": 41507,
+        "stars": 41510,
         "language": "TypeScript",
         "url": "https://github.com/outline/outline",
         "homepage": "https://www.getoutline.com",
@@ -3610,8 +3610,8 @@
           "slack",
           "wiki"
         ],
-        "pushed_at": "2026-12-08T23:55:19Z",
-        "updated_at": "2026-12-09T03:14:06Z",
+        "pushed_at": "2026-12-09T22:35:14Z",
+        "updated_at": "2026-12-10T06:28:38Z",
         "starred_at": "2018-05-13T11:37:12Z"
       },
       "summary": {
@@ -3782,7 +3782,7 @@
         "name": "netdata",
         "owner": "netdata",
         "description": "Full-stack observability · Metrics · Logs · Traces · Flows · Topology · Infrastructure · APM · NPM · DBM · RUM · Synthetics · Cloud · AI SRE · OpenTelemetry · SNMP · NetFlow/IPFIX/sFlow · IPMI · Redfish · 2000+ integrations",
-        "stars": 81834,
+        "stars": 81848,
         "language": "Go",
         "url": "https://github.com/netdata/netdata",
         "homepage": "https://www.netdata.cloud",
@@ -3808,8 +3808,8 @@
           "self-hosted",
           "sysadmin"
         ],
-        "pushed_at": "2026-12-09T00:13:42Z",
-        "updated_at": "2026-12-09T02:54:50Z",
+        "pushed_at": "2026-12-10T07:39:20Z",
+        "updated_at": "2026-12-10T07:37:14Z",
         "starred_at": "2018-02-22T13:09:47Z"
       },
       "summary": {
@@ -3881,7 +3881,7 @@
         "homepage": "",
         "topics": [],
         "pushed_at": "2021-03-21T21:08:49Z",
-        "updated_at": "2026-12-09T00:53:37Z",
+        "updated_at": "2026-12-09T14:52:41Z",
         "starred_at": "2018-02-20T16:53:42Z"
       },
       "summary": {
@@ -3931,7 +3931,7 @@
           "udp"
         ],
         "pushed_at": "2026-08-30T10:02:45Z",
-        "updated_at": "2026-12-09T00:59:05Z",
+        "updated_at": "2026-12-10T06:46:36Z",
         "starred_at": "2018-02-21T07:08:50Z"
       },
       "summary": {
@@ -3999,7 +3999,7 @@
         "name": "rclone",
         "owner": "rclone",
         "description": "\"rsync for cloud storage\" - Google Drive, S3, Dropbox, Backblaze B2, One Drive, Swift, Hubic, Wasabi, Google Cloud Storage, Azure Blob, Azure Files, Yandex Files",
-        "stars": 61641,
+        "stars": 61676,
         "language": "Go",
         "url": "https://github.com/rclone/rclone",
         "homepage": "https://rclone.org",
@@ -4025,8 +4025,8 @@
           "sync",
           "webdav"
         ],
-        "pushed_at": "2026-12-08T18:03:39Z",
-        "updated_at": "2026-12-09T03:32:02Z",
+        "pushed_at": "2026-12-09T20:31:03Z",
+        "updated_at": "2026-12-10T07:24:10Z",
         "starred_at": "2018-02-20T16:39:11Z"
       },
       "summary": {
@@ -4272,7 +4272,7 @@
         "name": "speedtest",
         "owner": "librespeed",
         "description": "Self-hosted Speed Test for HTML5 and more. Easy setup, examples, configurable, mobile friendly. Supports PHP, Node, Multiple servers, and more",
-        "stars": 15353,
+        "stars": 15361,
         "language": "JavaScript",
         "url": "https://github.com/librespeed/speedtest",
         "homepage": "https://librespeed.org",
@@ -4288,7 +4288,7 @@
           "xhr"
         ],
         "pushed_at": "2026-12-08T15:08:06Z",
-        "updated_at": "2026-12-09T00:53:34Z",
+        "updated_at": "2026-12-10T06:58:37Z",
         "starred_at": "2017-08-16T15:34:30Z"
       },
       "summary": {
@@ -4390,13 +4390,13 @@
         "name": "awesome-pcaptools",
         "owner": "caesar0301",
         "description": "A collection of tools developed by other researchers in the Computer Science area to process network traces. All the right reserved for the original authors.",
-        "stars": 3450,
+        "stars": 3451,
         "language": "N/A",
         "url": "https://github.com/caesar0301/awesome-pcaptools",
         "homepage": "http://caesar0301.github.io/awesome-pcaptools",
         "topics": [],
         "pushed_at": "2025-09-03T07:24:40Z",
-        "updated_at": "2026-12-06T15:14:54Z",
+        "updated_at": "2026-12-09T19:43:55Z",
         "starred_at": "2017-06-16T13:32:17Z"
       },
       "summary": {
@@ -4516,7 +4516,7 @@
         "name": "Shadowrocket-ADBlock-Rules",
         "owner": "h2y",
         "description": "提供多款 Shadowrocket 规则，带广告过滤功能。用于 iOS 未越狱设备选择性地自动翻墙。",
-        "stars": 16734,
+        "stars": 16735,
         "language": "Python",
         "url": "https://github.com/h2y/Shadowrocket-ADBlock-Rules",
         "homepage": "https://github.com/h2y/Shadowrocket-ADBlock-Rules/blob/master/readme.md",
@@ -4530,7 +4530,7 @@
           "surge"
         ],
         "pushed_at": "2021-04-12T16:11:40Z",
-        "updated_at": "2026-12-09T01:28:35Z",
+        "updated_at": "2026-12-09T23:23:28Z",
         "starred_at": "2017-08-04T11:37:58Z"
       },
       "summary": {
@@ -4631,7 +4631,7 @@
         "name": "HelloGitHub",
         "owner": "521xueweihan",
         "description": ":octocat: 分享 GitHub 上有趣、入门级的开源项目。Share interesting, entry-level open source projects on GitHub.",
-        "stars": 193922,
+        "stars": 194170,
         "language": "Python",
         "url": "https://github.com/521xueweihan/HelloGitHub",
         "homepage": "https://hellogithub.com",
@@ -4642,7 +4642,7 @@
           "python"
         ],
         "pushed_at": "2026-11-27T12:50:49Z",
-        "updated_at": "2026-12-09T03:46:28Z",
+        "updated_at": "2026-12-10T07:39:49Z",
         "starred_at": "2017-04-01T17:30:04Z"
       },
       "summary": {
@@ -4670,7 +4670,7 @@
         "name": "srs",
         "owner": "ossrs",
         "description": "SRS is a simple, high-performance, AI-driven real-time media server supporting RTMP, WebRTC, HLS, HTTP-FLV, HTTP-TS, SRT, MPEG-DASH, and GB28181, with codec support for H.264, H.265, AV1, VP9, AAC, Opus, and G.711.",
-        "stars": 29493,
+        "stars": 29495,
         "language": "C++",
         "url": "https://github.com/ossrs/srs",
         "homepage": "https://ossrs.io",
@@ -4697,7 +4697,7 @@
           "webrtc"
         ],
         "pushed_at": "2026-12-07T20:56:49Z",
-        "updated_at": "2026-12-08T16:29:43Z",
+        "updated_at": "2026-12-10T01:42:53Z",
         "starred_at": "2017-01-20T16:09:57Z"
       },
       "summary": {
@@ -4997,7 +4997,7 @@
         "name": "awesome-adb",
         "owner": "mzlogin",
         "description": "ADB Usage Complete / ADB 用法大全",
-        "stars": 12570,
+        "stars": 12572,
         "language": "N/A",
         "url": "https://github.com/mzlogin/awesome-adb",
         "homepage": "https://mazhuang.org/awesome-adb/",
@@ -5007,7 +5007,7 @@
           "android-debug-bridge"
         ],
         "pushed_at": "2026-09-29T06:42:05Z",
-        "updated_at": "2026-12-09T02:46:36Z",
+        "updated_at": "2026-12-10T02:23:32Z",
         "starred_at": "2016-08-27T12:36:14Z"
       },
       "summary": {
@@ -5072,13 +5072,13 @@
         "name": "finalspeed",
         "owner": "d1sm",
         "description": "高速双边加速软件,在高丢包,延迟环境下仍可达到90%物理带宽利用率.",
-        "stars": 2013,
+        "stars": 2012,
         "language": "N/A",
         "url": "https://github.com/d1sm/finalspeed",
         "homepage": "",
         "topics": [],
         "pushed_at": "2020-01-12T05:53:51Z",
-        "updated_at": "2026-11-28T16:20:13Z",
+        "updated_at": "2026-12-09T20:24:13Z",
         "starred_at": "2016-02-24T11:41:37Z"
       },
       "summary": {
@@ -5106,7 +5106,7 @@
         "name": "guzzle",
         "owner": "guzzle",
         "description": "Guzzle, an extensible PHP HTTP client",
-        "stars": 23440,
+        "stars": 23439,
         "language": "PHP",
         "url": "https://github.com/guzzle/guzzle",
         "homepage": "",
@@ -5120,8 +5120,8 @@
           "requests",
           "webservices"
         ],
-        "pushed_at": "2026-12-09T03:43:48Z",
-        "updated_at": "2026-12-08T21:18:57Z",
+        "pushed_at": "2026-12-10T03:31:12Z",
+        "updated_at": "2026-12-10T03:40:38Z",
         "starred_at": "2016-05-06T17:24:46Z"
       },
       "summary": {
@@ -5175,7 +5175,7 @@
           "tls",
           "whois"
         ],
-        "pushed_at": "2026-12-08T02:28:09Z",
+        "pushed_at": "2026-12-09T13:16:59Z",
         "updated_at": "2026-12-07T21:55:37Z",
         "starred_at": "2026-05-13T10:02:42Z"
       },
@@ -5204,13 +5204,13 @@
         "name": "ZTools",
         "owner": "ZToolsCenter",
         "description": "An open-source implementation of uTools, a high-performance, scalable application launcher and plugin platform | Supports macOS and Windows, 一个高性能、可扩展的应用启动器和插件平台  uTools 的开源实现 | 支持 macOS 和 Windows",
-        "stars": 4214,
+        "stars": 4218,
         "language": "TypeScript",
         "url": "https://github.com/ZToolsCenter/ZTools",
         "homepage": "",
         "topics": [],
-        "pushed_at": "2026-12-08T15:08:44Z",
-        "updated_at": "2026-12-09T03:40:00Z",
+        "pushed_at": "2026-12-10T03:00:14Z",
+        "updated_at": "2026-12-10T03:43:06Z",
         "starred_at": "2026-05-16T16:23:27Z"
       },
       "summary": {
@@ -5238,7 +5238,7 @@
         "name": "dbx",
         "owner": "t8y2",
         "description": "lightweight cross-platform database client for 100+ databases, including MySQL, PostgreSQL, SQLite, Redis, MongoDB, DuckDB, SQL Server, and Dameng. Built-in AI, MCP Server, CLI, desktop and Docker. | 轻量级跨平台数据库管理工具，支持 MySQL、PostgreSQL、SQLite、Redis、MongoDB、达梦等 100+ 数据库，提供桌面端、Docker、CLI、内置 AI 助手和 MCP。",
-        "stars": 32739,
+        "stars": 32863,
         "language": "Rust",
         "url": "https://github.com/t8y2/dbx",
         "homepage": "https://dbxio.com",
@@ -5262,8 +5262,8 @@
           "tauri",
           "vue"
         ],
-        "pushed_at": "2026-12-09T01:52:37Z",
-        "updated_at": "2026-12-09T03:45:30Z",
+        "pushed_at": "2026-12-10T03:56:27Z",
+        "updated_at": "2026-12-10T07:32:23Z",
         "starred_at": "2026-06-08T06:32:16Z"
       },
       "summary": {
@@ -5291,7 +5291,7 @@
         "name": "zlibrary.koplugin",
         "owner": "ZlibraryKO",
         "description": "Home of the KOReader Zlibrary plugin",
-        "stars": 937,
+        "stars": 941,
         "language": "Lua",
         "url": "https://github.com/ZlibraryKO/zlibrary.koplugin",
         "homepage": "",
@@ -5310,8 +5310,8 @@
           "zlibrary",
           "zlibrary-plugin"
         ],
-        "pushed_at": "2026-12-08T18:48:51Z",
-        "updated_at": "2026-12-08T13:45:34Z",
+        "pushed_at": "2026-12-09T18:56:42Z",
+        "updated_at": "2026-12-10T02:42:07Z",
         "starred_at": "2026-06-26T07:26:20Z"
       },
       "summary": {
@@ -5339,13 +5339,13 @@
         "name": "WechatOnCloud",
         "owner": "Gloridust",
         "description": "云微WOC，云微信，自由连接",
-        "stars": 4073,
+        "stars": 4076,
         "language": "TypeScript",
         "url": "https://github.com/Gloridust/WechatOnCloud",
         "homepage": "",
         "topics": [],
         "pushed_at": "2026-11-22T09:24:55Z",
-        "updated_at": "2026-12-09T03:04:33Z",
+        "updated_at": "2026-12-10T06:59:48Z",
         "starred_at": "2026-07-01T17:21:44Z"
       },
       "summary": {
@@ -5379,7 +5379,7 @@
         "homepage": "",
         "topics": [],
         "pushed_at": "2026-10-01T03:20:33Z",
-        "updated_at": "2026-12-03T15:25:14Z",
+        "updated_at": "2026-12-10T06:54:37Z",
         "starred_at": "2026-03-19T15:55:55Z"
       },
       "summary": {
@@ -5407,7 +5407,7 @@
         "name": "clawgod",
         "owner": "0Chencc",
         "description": "ClawGod is a runtime patch applied to the official Claude Code. It continues to be supported with each version update.",
-        "stars": 2366,
+        "stars": 2368,
         "language": "JavaScript",
         "url": "https://github.com/0Chencc/clawgod",
         "homepage": "http://clawgod.0chen.cc",
@@ -5427,8 +5427,8 @@
           "vibe-coding",
           "windows"
         ],
-        "pushed_at": "2026-12-08T19:37:01Z",
-        "updated_at": "2026-12-08T08:36:29Z",
+        "pushed_at": "2026-12-09T22:32:13Z",
+        "updated_at": "2026-12-09T13:12:10Z",
         "starred_at": "2026-08-06T09:07:38Z"
       },
       "summary": {
@@ -5456,7 +5456,7 @@
         "name": "ai-git-bot",
         "owner": "tmseidel",
         "description": "The self-hosted AI workflow automation platform for Git repositories.",
-        "stars": 209,
+        "stars": 211,
         "language": "Java",
         "url": "https://github.com/tmseidel/ai-git-bot",
         "homepage": "https://gitbot.eu",
@@ -5482,8 +5482,8 @@
           "self-hosted",
           "spring-boot"
         ],
-        "pushed_at": "2026-12-08T19:52:04Z",
-        "updated_at": "2026-12-05T20:03:53Z",
+        "pushed_at": "2026-12-09T21:10:29Z",
+        "updated_at": "2026-12-09T12:30:40Z",
         "starred_at": "2026-08-08T18:02:11Z"
       },
       "summary": {
@@ -5509,7 +5509,7 @@
         "name": "simplify-codebase",
         "owner": "tt-a1i",
         "description": "Prove and remove accidental codebase complexity without breaking behavior.",
-        "stars": 533,
+        "stars": 531,
         "language": "HTML",
         "url": "https://github.com/tt-a1i/simplify-codebase",
         "homepage": "",
@@ -5523,7 +5523,7 @@
           "refactoring"
         ],
         "pushed_at": "2026-09-04T07:13:36Z",
-        "updated_at": "2026-12-07T11:13:31Z",
+        "updated_at": "2026-12-09T17:23:17Z",
         "starred_at": "2026-08-27T18:21:58Z"
       },
       "summary": {
@@ -5551,7 +5551,7 @@
         "name": "Liyuan",
         "owner": "weidu12123",
         "description": "梨园 Liyuan — 以 rp agent为主体的ai角色扮演应用",
-        "stars": 299,
+        "stars": 300,
         "language": "TypeScript",
         "url": "https://github.com/weidu12123/Liyuan",
         "homepage": "",
@@ -5570,7 +5570,7 @@
           "websocket"
         ],
         "pushed_at": "2026-12-01T06:51:06Z",
-        "updated_at": "2026-12-07T10:38:26Z",
+        "updated_at": "2026-12-09T08:47:48Z",
         "starred_at": "2026-08-28T12:27:25Z"
       },
       "summary": {
@@ -5598,7 +5598,7 @@
         "name": "pocket-id",
         "owner": "pocket-id",
         "description": "The most user-friendly OpenID Connect Certified™ and OAuth 2.0 provider that lets users sign in to your applications with passkeys.",
-        "stars": 10645,
+        "stars": 10652,
         "language": "Go",
         "url": "https://github.com/pocket-id/pocket-id",
         "homepage": "https://pocket-id.org",
@@ -5612,8 +5612,8 @@
           "security",
           "self-hosted"
         ],
-        "pushed_at": "2026-12-09T03:07:05Z",
-        "updated_at": "2026-12-09T03:06:20Z",
+        "pushed_at": "2026-12-10T02:45:35Z",
+        "updated_at": "2026-12-09T23:27:02Z",
         "starred_at": "2026-09-02T19:52:02Z"
       },
       "summary": {
@@ -5706,8 +5706,8 @@
           "openai",
           "opencode"
         ],
-        "pushed_at": "2026-12-09T03:32:53Z",
-        "updated_at": "2026-12-09T01:24:03Z",
+        "pushed_at": "2026-12-10T06:37:08Z",
+        "updated_at": "2026-12-10T07:10:17Z",
         "starred_at": "2026-09-06T11:09:52Z"
       },
       "summary": {
@@ -5735,13 +5735,13 @@
         "name": "meow-rs",
         "owner": "meow-rs",
         "description": "A high-performance Rust implementation of the mihomo (Clash Meta) proxy kernel.",
-        "stars": 791,
+        "stars": 792,
         "language": "Rust",
         "url": "https://github.com/meow-rs/meow-rs",
         "homepage": "https://meow-rs.github.io/meow-rs/",
         "topics": [],
-        "pushed_at": "2026-12-09T03:36:55Z",
-        "updated_at": "2026-12-09T03:39:28Z",
+        "pushed_at": "2026-12-10T06:20:20Z",
+        "updated_at": "2026-12-09T13:53:59Z",
         "starred_at": "2026-09-09T19:07:50Z"
       },
       "summary": {
@@ -5769,7 +5769,7 @@
         "name": "pebrel",
         "owner": "Kuddev",
         "description": "AI-native, GPU-accelerated terminal emulator for Windows with SSH, persistent sessions, split panes, and first-class AI CLI workflows.",
-        "stars": 4080,
+        "stars": 4092,
         "language": "Rust",
         "url": "https://github.com/Kuddev/pebrel",
         "homepage": "https://pebrel.com",
@@ -5792,8 +5792,8 @@
           "terminal-emulator",
           "windows"
         ],
-        "pushed_at": "2026-12-09T03:45:26Z",
-        "updated_at": "2026-12-09T03:35:43Z",
+        "pushed_at": "2026-12-10T07:25:15Z",
+        "updated_at": "2026-12-10T06:47:44Z",
         "starred_at": "2026-09-12T14:37:25Z"
       },
       "summary": {
@@ -5819,7 +5819,7 @@
         "name": "tinycast",
         "owner": "abue-ammar",
         "description": "A native macOS launcher built for productivity. Fast, lightweight, and open source.",
-        "stars": 10332,
+        "stars": 10362,
         "language": "Swift",
         "url": "https://github.com/abue-ammar/tinycast",
         "homepage": "https://tinycast.dev",
@@ -5834,8 +5834,8 @@
           "swift",
           "window-manager"
         ],
-        "pushed_at": "2026-12-08T21:44:48Z",
-        "updated_at": "2026-12-09T02:17:03Z",
+        "pushed_at": "2026-12-09T19:02:16Z",
+        "updated_at": "2026-12-10T07:11:53Z",
         "starred_at": "2026-09-15T17:19:30Z"
       },
       "summary": {
@@ -5863,13 +5863,13 @@
         "name": "legadoSkill",
         "owner": "DandanLLab",
         "description": "",
-        "stars": 282,
+        "stars": 284,
         "language": "Python",
         "url": "https://github.com/DandanLLab/legadoSkill",
         "homepage": "",
         "topics": [],
         "pushed_at": "2026-03-21T14:05:02Z",
-        "updated_at": "2026-12-08T23:35:37Z",
+        "updated_at": "2026-12-10T06:00:24Z",
         "starred_at": "2026-09-17T12:41:25Z"
       },
       "summary": {
@@ -5973,13 +5973,13 @@
         "name": "TokenRouter",
         "owner": "TokenFlux",
         "description": "tokenrouter is the next generation llm gateway",
-        "stars": 477,
+        "stars": 479,
         "language": "Go",
         "url": "https://github.com/TokenFlux/TokenRouter",
         "homepage": "https://tokenflux.com",
         "topics": [],
-        "pushed_at": "2026-12-08T22:42:23Z",
-        "updated_at": "2026-12-09T01:30:52Z",
+        "pushed_at": "2026-12-09T17:26:56Z",
+        "updated_at": "2026-12-09T16:33:31Z",
         "starred_at": "2026-10-04T17:19:51Z"
       },
       "summary": {
@@ -6007,7 +6007,7 @@
         "name": "vera20k",
         "owner": "YuriPlanet",
         "description": "Red Alert 2: Yuri's Revenge reimplemented in Rust / 用 Rust 重写的《红警2：尤里的复仇》",
-        "stars": 1149,
+        "stars": 1175,
         "language": "Rust",
         "url": "https://github.com/YuriPlanet/vera20k",
         "homepage": "https://vera20k.org",
@@ -6022,8 +6022,8 @@
           "yuris-revenge",
           "yurisrevenge"
         ],
-        "pushed_at": "2026-12-09T03:41:24Z",
-        "updated_at": "2026-12-09T02:46:48Z",
+        "pushed_at": "2026-12-10T07:33:52Z",
+        "updated_at": "2026-12-10T04:35:51Z",
         "starred_at": "2026-10-04T17:26:52Z"
       },
       "summary": {
@@ -6091,7 +6091,7 @@
         "name": "lcu",
         "owner": "amontlabs",
         "description": "Codex computer use, decoupled from the app, for usage inside any harness.",
-        "stars": 2623,
+        "stars": 2630,
         "language": "JavaScript",
         "url": "https://github.com/amontlabs/lcu",
         "homepage": "https://lcu.amontlabs.com",
@@ -6110,8 +6110,8 @@
           "pi-agent",
           "x11"
         ],
-        "pushed_at": "2026-12-07T11:58:33Z",
-        "updated_at": "2026-12-08T13:26:52Z",
+        "pushed_at": "2026-12-09T09:48:30Z",
+        "updated_at": "2026-12-10T07:27:32Z",
         "starred_at": "2026-10-05T15:29:23Z"
       },
       "summary": {
@@ -6137,7 +6137,7 @@
         "name": "animal-island-ui",
         "owner": "guokaigdg",
         "description": "A Kawaii React UI component library | Vibe-coding friendly 一个可爱的 React UI 组件库 | vibecoding 友好",
-        "stars": 5266,
+        "stars": 5274,
         "language": "TypeScript",
         "url": "https://github.com/guokaigdg/animal-island-ui",
         "homepage": "https://guokaigdg.github.io/animal-island-ui/",
@@ -6149,8 +6149,8 @@
           "ui-design",
           "vibecoding"
         ],
-        "pushed_at": "2026-12-03T13:16:23Z",
-        "updated_at": "2026-12-08T17:46:25Z",
+        "pushed_at": "2026-12-09T13:33:59Z",
+        "updated_at": "2026-12-10T07:24:00Z",
         "starred_at": "2026-10-09T07:31:19Z"
       },
       "summary": {
@@ -6178,13 +6178,13 @@
         "name": "scopeweaver",
         "owner": "cskwork",
         "description": "Self-hosted multi-agent security exploration console (Go, embedded Next.js, PostgreSQL, 6 locales, AGPL-3.0).",
-        "stars": 1260,
+        "stars": 1271,
         "language": "Go",
         "url": "https://github.com/cskwork/scopeweaver",
         "homepage": "https://cskwork.github.io/scopeweaver/",
         "topics": [],
         "pushed_at": "2026-12-09T00:13:16Z",
-        "updated_at": "2026-12-09T00:15:39Z",
+        "updated_at": "2026-12-10T05:55:18Z",
         "starred_at": "2026-10-10T20:27:57Z"
       },
       "summary": {
@@ -6212,7 +6212,7 @@
         "name": "OpenPaste",
         "owner": "SwallOwDili",
         "description": "macOS 原生剪贴板历史、收藏与快速翻译工具，本机存储，Paste 的开源替代",
-        "stars": 48,
+        "stars": 47,
         "language": "Swift",
         "url": "https://github.com/SwallOwDili/OpenPaste",
         "homepage": "",
@@ -6227,7 +6227,7 @@
           "swift"
         ],
         "pushed_at": "2026-12-04T14:36:30Z",
-        "updated_at": "2026-12-09T01:29:16Z",
+        "updated_at": "2026-12-10T01:31:20Z",
         "starred_at": "2026-10-12T15:52:20Z"
       },
       "summary": {
@@ -6255,7 +6255,7 @@
         "name": "HivisionIDPhotos",
         "owner": "Zeyi-Lin",
         "description": "⚡️HivisionIDPhotos: a lightweight and efficient AI ID photos tools. 一个轻量级的AI证件照制作算法。",
-        "stars": 21830,
+        "stars": 21834,
         "language": "Python",
         "url": "https://github.com/Zeyi-Lin/HivisionIDPhotos",
         "homepage": "https://modelscope.cn/studios/SwanLab/HivisionIDPhotos",
@@ -6274,7 +6274,7 @@
           "unet"
         ],
         "pushed_at": "2026-07-03T04:12:11Z",
-        "updated_at": "2026-12-09T01:52:54Z",
+        "updated_at": "2026-12-10T06:57:10Z",
         "starred_at": "2026-10-16T16:11:31Z"
       },
       "summary": {
@@ -6302,7 +6302,7 @@
         "name": "vorssaint-utils",
         "owner": "vorssaint",
         "description": "Free and open-source macOS menu bar toolkit.",
-        "stars": 38167,
+        "stars": 38333,
         "language": "Swift",
         "url": "https://github.com/vorssaint/vorssaint-utils",
         "homepage": "https://vorssaint.com",
@@ -6325,7 +6325,7 @@
           "window-switcher"
         ],
         "pushed_at": "2026-12-06T03:06:57Z",
-        "updated_at": "2026-12-09T03:38:28Z",
+        "updated_at": "2026-12-10T07:39:32Z",
         "starred_at": "2026-10-30T17:44:32Z"
       },
       "summary": {
@@ -6351,13 +6351,13 @@
         "name": "voicekey",
         "owner": "J3n5en",
         "description": "macOS hold-to-talk / tap-to-talk dictation with Doubao & WeType ASR",
-        "stars": 695,
+        "stars": 699,
         "language": "Rust",
         "url": "https://github.com/J3n5en/voicekey",
         "homepage": "",
         "topics": [],
         "pushed_at": "2026-12-06T11:05:52Z",
-        "updated_at": "2026-12-08T06:40:27Z",
+        "updated_at": "2026-12-10T07:11:49Z",
         "starred_at": "2026-11-05T15:03:06Z"
       },
       "summary": {
@@ -6385,13 +6385,13 @@
         "name": "honk",
         "owner": "daeuniverse",
         "description": "A Linux transparent proxy inspired by dae & sing-box, with eBPF routing and its own TCP/IP stack.",
-        "stars": 2229,
+        "stars": 2238,
         "language": "Rust",
         "url": "https://github.com/daeuniverse/honk",
         "homepage": "https://daeuniverse.org/honk/",
         "topics": [],
         "pushed_at": "2026-12-07T18:20:29Z",
-        "updated_at": "2026-12-09T02:42:50Z",
+        "updated_at": "2026-12-10T07:23:32Z",
         "starred_at": "2026-11-08T15:03:18Z"
       },
       "summary": {
@@ -6453,13 +6453,13 @@
         "name": "Phosphor",
         "owner": "momenbasel",
         "description": "Free and open-source iOS device manager for macOS. Browse backups, export messages, extract photos, manage apps - no subscriptions, no iCloud lock-in.",
-        "stars": 736,
+        "stars": 737,
         "language": "Swift",
         "url": "https://github.com/momenbasel/Phosphor",
         "homepage": "http://www.moamenbasel.com/Phosphor/",
         "topics": [],
-        "pushed_at": "2026-12-08T15:51:33Z",
-        "updated_at": "2026-12-08T22:59:30Z",
+        "pushed_at": "2026-12-09T18:20:27Z",
+        "updated_at": "2026-12-09T10:45:58Z",
         "starred_at": "2026-11-12T18:41:50Z"
       },
       "summary": {
@@ -6533,8 +6533,8 @@
         "full_name": "zephyr4123/snug",
         "name": "snug",
         "owner": "zephyr4123",
-        "description": "让远程 Mac 在任意设备上获得原生级体验。支持 UU远程、CrossDesk、连连控、RustDesk（自建服务器）与向日葵（官方适配版）：每台设备专属屏幕，画面铺满无黑边；触摸、桌面两种模式；原生触屏手势，App 资源库。Make your remote Mac native on any device. Works with UU Remote, CrossDesk, AskLink, RustDesk (self-hosted) and Sunlogin (official port): a dedicated screen per device, touch and desktop modes, native touch gestures and an App Library.",
-        "stars": 1907,
+        "description": "让远程 Mac 在任意设备上获得原生级体验。支持 UU远程、CrossDesk、连连控、RustDesk（自建服务器）、ToDesk 与向日葵（官方适配版）：每台设备专属屏幕，画面铺满无黑边；触摸、桌面两种模式；原生触屏手势，App 资源库。Make your remote Mac native on any device. Works with UU Remote, CrossDesk, AskLink, RustDesk (self-hosted), ToDesk and Sunlogin (official port): a screen per device, touch and desktop modes, native gestures and an App Library.",
+        "stars": 1933,
         "language": "Swift",
         "url": "https://github.com/zephyr4123/snug",
         "homepage": "",
@@ -6548,7 +6548,6 @@
           "macos",
           "menubar-app",
           "multi-monitor",
-          "productivity",
           "remote-control",
           "remote-desktop",
           "rustdesk",
@@ -6556,12 +6555,13 @@
           "swift",
           "swiftui",
           "tablet",
+          "todesk",
           "uu-remote",
           "virtual-display",
           "window-management"
         ],
-        "pushed_at": "2026-12-08T17:21:45Z",
-        "updated_at": "2026-12-09T03:40:43Z",
+        "pushed_at": "2026-12-10T07:27:47Z",
+        "updated_at": "2026-12-10T07:25:22Z",
         "starred_at": "2026-11-18T15:37:01Z"
       },
       "summary": {
@@ -6589,7 +6589,7 @@
         "name": "cap",
         "owner": "tiagozip",
         "description": "The open-source, privacy-friendly CAPTCHA you host yourself. Bots and AI agents out, people in.",
-        "stars": 8654,
+        "stars": 8676,
         "language": "JavaScript",
         "url": "https://github.com/tiagozip/cap",
         "homepage": "https://trycap.dev",
@@ -6604,7 +6604,7 @@
           "proof-of-work"
         ],
         "pushed_at": "2026-12-06T11:40:06Z",
-        "updated_at": "2026-12-09T02:31:56Z",
+        "updated_at": "2026-12-10T06:20:12Z",
         "starred_at": "2026-11-20T20:37:39Z"
       },
       "summary": {
@@ -6632,13 +6632,13 @@
         "name": "zword",
         "owner": "sai2fast",
         "description": "The reverse engineering engine built for AI agents. Decompile whole binaries in seconds; every answer is backed by the original bytes.",
-        "stars": 1390,
+        "stars": 1939,
         "language": "Rust",
         "url": "https://github.com/sai2fast/zword",
         "homepage": "https://zword.to/",
         "topics": [],
-        "pushed_at": "2026-12-07T14:08:52Z",
-        "updated_at": "2026-12-09T03:46:40Z",
+        "pushed_at": "2026-12-10T07:35:26Z",
+        "updated_at": "2026-12-10T07:33:53Z",
         "starred_at": "2026-12-08T15:01:35Z"
       },
       "summary": {
