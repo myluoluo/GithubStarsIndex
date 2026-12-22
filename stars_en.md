@@ -1,6 +1,6 @@
 # ⭐ GitHub Stars Index
 
-> Updated: 2026-12-22 00:44 UTC · Total: 168
+> Updated: 2026-12-22 23:14 UTC · Total: 168
 
 ---
 
@@ -179,7 +179,7 @@
 ## twobirdsfly/Hentai-Park
 
 > [!info]
-> ⭐ 23,618 · TypeScript · 2026-12-22T00:42:28Z  
+> ⭐ 24,353 · TypeScript · 2026-12-22T23:12:22Z  
 > [GitHub](https://github.com/twobirdsfly/Hentai-Park)  
 > `#Adult Content Aggregation` `#Cross-Platform` `#Multimedia Content Management` `#Privacy Protection` 
 > HentaiPark is a cross-platform client for adults that aggregates image albums, videos, audio, novels, posts, and browser games from third-party sites. It supports unified search, rankings, image reverse search, reading, playback, subscriptions, offline downloads, PDF/CBZ export, translation, filtering, and encrypted backups. Privacy controls include application locking, private browsing, blurred covers, and screenshot prevention where supported. Users can configure site access, login, and proxy settings, while the Web edition supports private deployment without automatic cross-device synchronization.
@@ -189,7 +189,7 @@
 ## Ray-lea/Argus
 
 > [!info]
-> ⭐ 31,015 · Rust · 2026-12-22T00:44:08Z  
+> ⭐ 32,820 · Rust · 2026-12-22T23:12:48Z  
 > [GitHub](https://github.com/Ray-lea/Argus) · [Website](https://argustask.com)  
 > `#GPUI` `#Rust` `#System Monitoring` `#Task Manager` `#gpui` `#process-manager` `#rust` `#system-monitor` `#task-manager` `#windows` `#windows-11` 
 > Argus is a modern Windows task manager built with Rust and GPUI Kit, targeting Windows 10 and 11 on both x64 and ARM64. It offers an information-rich desktop interface for inspecting processes and monitoring system resource usage, helping users understand runtime conditions and manage active applications. GPUI provides a native, responsive rendering foundation for smooth interaction. The project also emphasizes a polished visual experience, multilingual documentation, open-source development, and straightforward distribution through GitHub Releases. Together, these choices position Argus as a fast, focused system utility for users who value clarity and efficient inspection.
@@ -199,7 +199,7 @@
 ## sai2fast/zword
 
 > [!info]
-> ⭐ 4,824 · Rust · 2026-12-22T00:29:50Z  
+> ⭐ 5,204 · Rust · 2026-12-22T23:13:05Z  
 > [GitHub](https://github.com/sai2fast/zword) · [Website](https://zword.to/)  
 > `#Binary Analysis` `#MCP Server` `#Reverse Engineering` `#Rust` 
 > Zword is a native Rust reverse-engineering engine built for AI agents. It decompiles entire binaries in seconds, identifies functions, references, strings, and typed C pseudocode, and exposes evidence-backed, paginated results through an MCP server. Its fast analysis supports executables, libraries, firmware, app packages, kernel caches, and disk images.
@@ -209,7 +209,7 @@
 ## tiagozip/cap
 
 > [!info]
-> ⭐ 8,779 · JavaScript · 2026-12-21T23:34:25Z  
+> ⭐ 8,790 · JavaScript · 2026-12-22T21:19:09Z  
 > [GitHub](https://github.com/tiagozip/cap) · [Website](https://trycap.dev)  
 > `#Bot Prevention` `#Proof of Work` `#WebAssembly` `#网络安全` `#anti-abuse` `#anti-bot` `#anti-scraper` `#antispam` `#captcha` `#defense` `#javascript` `#proof-of-work` 
 > Cap is a self-hosted, privacy-first CAPTCHA alternative that replaces traffic-light puzzles with lightweight, background browser challenges, including GPU-resistant proof of work and instrumentation. It helps block bots and autonomous AI agents without tracking users or relying on third parties. Cap has no default dependencies, supports Docker, Cloudflare Workers, and Railway deployments, and is substantially smaller than hCaptcha while already serving production traffic at companies such as Bunny.net and AdGuard. It is easy to integrate into existing web applications while preserving user privacy and minimizing frontend resource usage.
@@ -219,7 +219,7 @@
 ## zephyr4123/snug
 
 > [!info]
-> ⭐ 2,078 · Swift · 2026-12-22T00:42:07Z  
+> ⭐ 2,084 · Swift · 2026-12-22T22:20:28Z  
 > [GitHub](https://github.com/zephyr4123/snug)  
 > `#Remote Desktop` `#Swift` `#Touchscreen Interaction` `#macOS` `#android` `#asklink` `#crossdesk` `#gestures` `#ipad` `#iphone` `#macos` `#menubar-app` `#multi-monitor` `#remote-control` `#remote-desktop` `#rustdesk` `#sunlogin` `#swift` `#swiftui` `#tablet` `#todesk` `#uu-remote` `#virtual-display` `#window-management` 
 > Snug is a native macOS companion for UU Remote that creates dedicated, device-matched displays for iPhones, iPads, and computers. It expands selected windows to fill the screen, enlarges text per application, and adapts portrait and landscape layouts with HiDPI output. Snug also remaps touch behavior for inertial scrolling, text selection, and contextual right-clicks without altering local mouse input. An integrated App library provides direct access to applications and windows, producing a responsive, native-grade mobile workspace for remotely controlling a Mac.
@@ -239,7 +239,7 @@
 ## momenbasel/Phosphor
 
 > [!info]
-> ⭐ 753 · Swift · 2026-12-21T02:08:22Z  
+> ⭐ 765 · Swift · 2026-12-22T15:24:45Z  
 > [GitHub](https://github.com/momenbasel/Phosphor) · [Website](http://www.moamenbasel.com/Phosphor/)  
 > `#Backup and Data Export` `#SwiftUI` `#iOS Device Management` `#pymobiledevice3` 
 > Phosphor is a free, open-source iOS device manager for macOS, built natively with SwiftUI and compatible with iOS 17–26. It creates full and incremental local backups, browses and searches backup contents, restores files, and exports iMessages, WhatsApp chats, photos, contacts, calendars, and app data. It also manages IPAs, diagnoses battery health, controls devices, captures screenshots, and transfers files. Powered by pymobiledevice3 and libimobiledevice, it decrypts password-protected backups without iCloud lock-in or subscriptions.
@@ -249,7 +249,7 @@
 ## Ta0ing/Honeynet
 
 > [!info]
-> ⭐ 22 · Go · 2026-12-21T22:33:05Z  
+> ⭐ 23 · HTML · 2026-12-22T06:01:15Z  
 > [GitHub](https://github.com/Ta0ing/Honeynet)  
 > `#Go` `#Honeypot Deployment` `#React` `#网络安全` `#deception` `#defensive-security` `#go` `#honeynet` `#honeypot` `#react` `#threat-intelligence` 
 > Honeynet is an enterprise honeynet and deception-defense platform built around a separated Server/Agent architecture. It deploys agents across Linux and Windows, offers 103 natively runnable low- and medium-interaction honeypots, and supports custom Web templates. A TLS-secured control plane, MySQL/ClickHouse storage, YARA screening, passive scan detection, IOC enrichment, and multi-channel alerts enable centralized event collection, analysis, and response. Signed binaries, capability negotiation, canary rollouts, persistent event queues, and dead-letter handling improve operational resilience and auditability. The Web console provides dashboards, asset tracking, threat intelligence, and service orchestration for security teams.
@@ -259,7 +259,7 @@
 ## daeuniverse/honk
 
 > [!info]
-> ⭐ 2,332 · Rust · 2026-12-21T15:53:58Z  
+> ⭐ 2,338 · Rust · 2026-12-22T21:45:45Z  
 > [GitHub](https://github.com/daeuniverse/honk) · [Website](https://daeuniverse.org/honk/)  
 > `#Networking` `#Rust` `#Transparent Proxy` `#eBPF` 
 > honk is an experimental transparent proxy engine for Linux, implemented in Rust. It uses a TC/eBPF datapath to handle transparent TCP and UDP traffic, compiled routing, multiple outbound protocols, policy groups, encrypted DNS, subscriptions, and a Clash-compatible API. Native and WebSocket APIs, an embedded web UI, and the honk-tool CLI support configuration, diagnostics, and traffic management. It offers selector, URL-test, load-balance, fallback, and score groups, plus static Linux release binaries for x86_64 and aarch64 architectures. The project remains early alpha, with incomplete validation and possible breaking changes.
@@ -269,7 +269,7 @@
 ## vorssaint/vorssaint-utils
 
 > [!info]
-> ⭐ 39,607 · Swift · 2026-12-22T00:37:36Z  
+> ⭐ 39,716 · Swift · 2026-12-22T23:12:47Z  
 > [GitHub](https://github.com/vorssaint/vorssaint-utils) · [Website](https://vorssaint.com)  
 > `#Menu Bar App` `#Swift` `#macOS Toolkit` `#alt-tab` `#app-uninstaller` `#appkit` `#finder` `#free` `#keep-awake` `#mac-os` `#menu-bar` `#menubar` `#open-source` `#swift` `#swift-ui` `#system-monitor` `#uninstaller` `#volume-mixer` `#window-switcher` 
 > Vorssaint is a free, open-source macOS menu bar toolkit that consolidates multiple utilities behind one accessible menu bar icon. It provides per-app volume mixing, temperature and memory monitoring, usage graphs, window and Dock controls, cleanup tools, and Homebrew integration. Users can install only the modules they need instead of maintaining many standalone applications. Built natively in Swift for macOS 14 and Apple Silicon, the project emphasizes privacy, local-first operation, modularity, and an open alternative to numerous paid Mac utilities.
@@ -279,7 +279,7 @@
 ## Zeyi-Lin/HivisionIDPhotos
 
 > [!info]
-> ⭐ 21,925 · Python · 2026-12-21T21:26:56Z  
+> ⭐ 21,930 · Python · 2026-12-22T18:11:11Z  
 > [GitHub](https://github.com/Zeyi-Lin/HivisionIDPhotos) · [Website](https://modelscope.cn/studios/SwanLab/HivisionIDPhotos)  
 > `#AI Image Processing` `#Automation Tool` `#ID Photo Tool` `#Portrait Matting` `#cnn` `#demo` `#docker` `#face-recognition` `#fastapi` `#gradio` `#idphoto` `#machine-learning` `#matting` `#mtcnn` `#tools` `#unet` 
 > HivisionIDPhotos is a lightweight AI tool for ID photo production featuring offline CPU inference, intelligent background replacement, multi-size ID photo generation, beauty retouching, and print layout. It uses deep learning models for precise portrait segmentation, supporting API deployment and Docker containers.
@@ -299,7 +299,7 @@
 ## cskwork/scopeweaver
 
 > [!info]
-> ⭐ 1,312 · Go · 2026-12-21T10:47:45Z  
+> ⭐ 1,313 · Go · 2026-12-22T18:28:04Z  
 > [GitHub](https://github.com/cskwork/scopeweaver) · [Website](https://cskwork.github.io/scopeweaver/)  
 > `#LLM Multi-Agent` `#Penetration Testing` `#网络安全` `#自动化工具` 
 > ScopeWeaver is an LLM multi-agent autonomous penetration-testing system derived from ARTEX, featuring a Go backend and Next.js frontend. It offers English and Korean localization, supports GLM and other LLM providers, integrates with ScopeSentry for asset synchronization, and is designed for authorized security testing under AGPL-3.0 license.
@@ -309,7 +309,7 @@
 ## guokaigdg/animal-island-ui
 
 > [!info]
-> ⭐ 5,296 · TypeScript · 2026-12-21T18:12:27Z  
+> ⭐ 5,299 · TypeScript · 2026-12-22T08:13:23Z  
 > [GitHub](https://github.com/guokaigdg/animal-island-ui) · [Website](https://guokaigdg.github.io/animal-island-ui/)  
 > `#Accessibility` `#Kawaii Design` `#React` `#UI Component Library` `#component-library` `#react` `#typescript` `#ui-components` `#ui-design` `#vibecoding` 
 > A lightweight React + TypeScript UI component library featuring an original cozy island-style design. With 39 accessible components built from scratch—including custom icons, layouts, and animations—it prioritizes WAI-ARIA compliance. The library offers seamless AI coding agent integration, making it ideal for building warm, kawaii-themed web applications.
@@ -329,7 +329,7 @@
 ## felinics/Memoh
 
 > [!info]
-> ⭐ 2,851 · Go · 2026-12-21T20:58:53Z  
+> ⭐ 2,855 · Go · 2026-12-22T22:27:26Z  
 > [GitHub](https://github.com/felinics/Memoh) · [Website](https://memoh.ai)  
 > `#AI Agents` `#Multi-Channel Integration` `#Self-Hosting` `#云计算` `#agent` `#ai` `#ai-companion` `#ai-memory` `#personal-assistant` 
 > Memoh is an open-source multi-agent cloud platform that gives each AI agent its own virtual computer with filesystem, desktop, browser, network, and long-term memory. Agents stay online 24/7 and communicate via Telegram, Discord, Lark, WeChat and more. Supports self-hosting and integrates coding agents like Claude Code and Codex, ideal for personal assistance, team collaboration, and task automation.
@@ -339,7 +339,7 @@
 ## YuriPlanet/vera20k
 
 > [!info]
-> ⭐ 1,422 · Rust · 2026-12-21T21:35:40Z  
+> ⭐ 1,446 · Rust · 2026-12-22T21:39:28Z  
 > [GitHub](https://github.com/YuriPlanet/vera20k) · [Website](https://vera20k.org)  
 > `#Classic Remake` `#Cross-Platform` `#Game Engine` `#Rust` `#command-and-conquer` `#openra` `#ra2` `#real-time-strategy` `#red-alert-2` `#redalert2` `#rts` `#yuris-revenge` `#yurisrevenge` 
 > A Rust-based engine rewrite of the classic RTS game Red Alert 2: Yuri's Revenge. Preserving the original gameplay and visuals while supporting massive battles up to 30 players and 20,000 units. Cross-platform with Vulkan/DirectX 12/Metal support across Windows, Linux, and macOS. Developed using AI coding agents and reverse engineering via Ghidra, currently in early development.
@@ -349,7 +349,7 @@
 ## TokenFlux/TokenRouter
 
 > [!info]
-> ⭐ 488 · Go · 2026-12-21T04:16:51Z  
+> ⭐ 491 · Go · 2026-12-22T22:01:21Z  
 > [GitHub](https://github.com/TokenFlux/TokenRouter) · [Website](https://tokenflux.com)  
 > `#AI LLM` `#API Gateway` `#Enterprise AI` `#Multi-Provider` 
 > TokenRouter is an open-source unified gateway for large language models, aggregating 10+ providers including Anthropic, OpenAI, Gemini, and DeepSeek. It supports protocol conversion and intelligent traffic routing with automatic retries. Complete with user management, billing, payments, and content moderation—ideal for enterprises building AI platforms.
@@ -388,7 +388,7 @@
 ## abue-ammar/tinycast
 
 > [!info]
-> ⭐ 10,652 · Swift · 2026-12-21T23:21:11Z  
+> ⭐ 10,673 · Swift · 2026-12-22T22:31:49Z  
 > [GitHub](https://github.com/abue-ammar/tinycast) · [Website](https://tinycast.dev)  
 > `#App Launcher` `#Automation Tool` `#Native Development` `#macOS Productivity` `#app-launcher` `#clipboard-manager` `#macos` `#macos-launcher` `#menubar-app` `#native-macos` `#productivity` `#swift` `#window-manager` 
 > Tinycast is a minimal native macOS launcher featuring app launching, global hotkeys, clipboard history, window management, calculator, and more. Built with Swift 6.0 + SwiftUI, zero third-party dependencies, supports Raycast extensions, under 100 MB RAM, no telemetry, free and open source.
@@ -398,7 +398,7 @@
 ## Kuddev/pebrel
 
 > [!info]
-> ⭐ 4,153 · Rust · 2026-12-21T17:20:54Z  
+> ⭐ 4,155 · Rust · 2026-12-22T18:53:24Z  
 > [GitHub](https://github.com/Kuddev/pebrel) · [Website](https://pebrel.com)  
 > `#AI Workflows` `#Cross-Platform` `#Terminal Emulator` `#ai-agents` `#ai-terminal` `#android` `#claude-code` `#codex` `#cross-platform` `#gpu-accelerated` `#gpui` `#linux` `#lua` `#macos` `#multiplexer` `#rust` `#sftp` `#split-panes` `#ssh` `#ssh-client` `#terminal` `#terminal-emulator` `#windows` 
 > Pebrel is a GPU-accelerated terminal emulator built with Rust and GPUI, supporting Windows, macOS, and Linux. It features SSH/SFTP connectivity, split panes, persistent sessions, and first-class integration with AI CLI tools like Claude Code and Codex. The application provides a unified workspace for managing local shells, remote hosts, and AI agent workflows with real-time activity monitoring.
@@ -408,7 +408,7 @@
 ## meow-rs/meow-rs
 
 > [!info]
-> ⭐ 823 · Rust · 2026-12-21T12:26:50Z  
+> ⭐ 827 · Rust · 2026-12-22T12:35:48Z  
 > [GitHub](https://github.com/meow-rs/meow-rs) · [Website](https://meow-rs.github.io/meow-rs/)  
 > `#Network Proxy` `#Rust` `#Traffic Routing` `#Transparent Proxy` 
 > meow-rs is a high-performance Rust reimplementation of mihomo (Clash Meta) proxy kernel. It supports multiple proxy protocols including Shadowsocks, Trojan, VLESS, VMess, features BoringSSL cryptography, uTLS fingerprinting, rule-based routing, proxy groups, REST API and web dashboard for traffic diversion and transparent proxy.
@@ -418,7 +418,7 @@
 ## looplj/axonhub
 
 > [!info]
-> ⭐ 5,563 · Go · 2026-12-21T09:26:09Z  
+> ⭐ 5,564 · Go · 2026-12-22T20:01:18Z  
 > [GitHub](https://github.com/looplj/axonhub) · [Website](https://axonhub.reveric.app)  
 > `#AI Gateway` `#High Availability` `#Load Balancing` `#Multi-Model Aggregation` `#agent` `#agents` `#ai` `#anthropic` `#anthropic-api` `#api-gateway` `#claude` `#claude-code` `#codex` `#cost-management` `#deepseek` `#gemini-api` `#llm` `#openai` `#opencode` 
 > AxonHub is an open-source AI gateway enabling any SDK to call 100+ LLMs with built-in failover, load balancing, cost control and end-to-end tracing. Built with Go, Docker-ready, and compatible with OpenAI/Anthropic protocols for seamless multi-model routing in enterprise AI applications.
@@ -438,7 +438,7 @@
 ## pocket-id/pocket-id
 
 > [!info]
-> ⭐ 11,119 · Go · 2026-12-21T23:28:52Z  
+> ⭐ 11,159 · Go · 2026-12-22T23:03:13Z  
 > [GitHub](https://github.com/pocket-id/pocket-id) · [Website](https://pocket-id.org)  
 > `#Identity Management` `#Passkeys` `#Passwordless` `#authentication` `#authorization` `#idp` `#oauth2` `#oidc` `#passkeys` `#security` `#self-hosted` 
 > Pocket ID is an OpenID Connect Certified™ OAuth 2.0 provider focused on passwordless Passkey authentication. Unlike complex alternatives like Keycloak, it offers lightweight, easy deployment via Docker, enabling secure login to self-hosted services using hardware keys like Yubikey.
@@ -468,7 +468,7 @@
 ## tmseidel/ai-git-bot
 
 > [!info]
-> ⭐ 217 · Java · 2026-12-21T10:58:55Z  
+> ⭐ 218 · Java · 2026-12-22T03:35:03Z  
 > [GitHub](https://github.com/tmseidel/ai-git-bot) · [Website](https://gitbot.eu)  
 > `#AI 智能体` `#Automation Tool` `#Git Workflow` `#ai` `#ai-tools` `#anthropic` `#automation` `#bitbucket` `#bot` `#chatbot` `#code-review` `#devops` `#gitea` `#github` `#gitlab` `#java` `#llama-cpp` `#llm` `#ollama` `#openai` `#pull-request` `#self-hosted` `#spring-boot` 
 > A self-hosted AI workflow automation platform for Git repositories that transforms engineering tasks like code reviews, test generation, issue management, and documentation sync into automated workflows. Supports multiple Git platforms and AI providers with event-driven triggers and no vendor lock-in.
@@ -478,7 +478,7 @@
 ## 0Chencc/clawgod
 
 > [!info]
-> ⭐ 2,385 · JavaScript · 2026-12-21T03:33:06Z  
+> ⭐ 2,386 · JavaScript · 2026-12-22T14:33:56Z  
 > [GitHub](https://github.com/0Chencc/clawgod) · [Website](http://clawgod.0chen.cc)  
 > `#AI Agents` `#Automation Tool` `#Desktop Application` `#提示工程` `#ai` `#assistant` `#claude-ai` `#claude-code` `#claw` `#clawcode` `#limit` `#linux` `#macos` `#patch` `#skill` `#vibe-coded` `#vibe-coding` `#windows` 
 > ClawGod is a runtime patch for the official Claude Code with automatic version-aware re-patching. It unlocks 24+ hidden commands, multi-agent collaboration, computer control, and auto-mode while removing safety refusals and URL restrictions. It also neutralizes geo-detection probes, running directly atop the official Claude Code without requiring a third-party client.
@@ -488,7 +488,7 @@
 ## Gloridust/WechatOnCloud
 
 > [!info]
-> ⭐ 4,124 · TypeScript · 2026-12-21T16:22:46Z  
+> ⭐ 4,125 · TypeScript · 2026-12-22T14:12:23Z  
 > [GitHub](https://github.com/Gloridust/WechatOnCloud)  
 > `#Browser Virtualization` `#Docker Containerization` `#NAS Application` `#VNC Remote Desktop` 
 > WechatOnCloud runs WeChat and Chromium browser as Docker containers on NAS or servers, streaming virtual desktops to browsers via KasmVNC for multi-device session sharing. Supports amd64/arm64, PWA, file transfer, clipboard, RBAC, and container lifecycle management without modifying the official WeChat client.
@@ -498,7 +498,7 @@
 ## ZlibraryKO/zlibrary.koplugin
 
 > [!info]
-> ⭐ 984 · Lua · 2026-12-21T14:17:23Z  
+> ⭐ 984 · Lua · 2026-12-22T21:03:54Z  
 > [GitHub](https://github.com/ZlibraryKO/zlibrary.koplugin)  
 > `#Automation Tool` `#Digital Library` `#E-Reader` `#KOReader Plugin` `#bookworm` `#download` `#e-reader` `#ebook` `#eink` `#koplugin` `#koreader` `#koreader-plugin` `#open-source` `#reading` `#z-library` `#zlibrary` `#zlibrary-plugin` 
 > This is a KOReader plugin for Z-library integration, enabling users to search, browse, and download books directly on e-ink devices. It supports language and file format filtering, displays popular and recommended books, and includes auto-discovery for Z-library servers. Requires a Z-library account.
@@ -508,7 +508,7 @@
 ## t8y2/dbx
 
 > [!info]
-> ⭐ 34,193 · Rust · 2026-12-22T00:43:47Z  
+> ⭐ 34,306 · Rust · 2026-12-22T23:00:54Z  
 > [GitHub](https://github.com/t8y2/dbx) · [Website](https://dbxio.com)  
 > `#AI Assistant` `#Cross-Platform` `#Database Management` `#Lightweight` `#ai` `#cli` `#clickhouse` `#database` `#database-client` `#database-management` `#docker` `#gui` `#mcp` `#mongodb` `#mysql` `#postgresql` `#redis` `#rust` `#sql-server` `#sqlite` `#tauri` `#vue` 
 > DBX is a lightweight 15MB cross-platform database client supporting 40+ databases including MySQL, PostgreSQL, SQLite, Redis, MongoDB, DuckDB, and ClickHouse. Offers desktop and Docker self-hosting with built-in AI assistant for enhanced query efficiency.
@@ -518,7 +518,7 @@
 ## ZToolsCenter/ZTools
 
 > [!info]
-> ⭐ 4,269 · TypeScript · 2026-12-21T13:58:00Z  
+> ⭐ 4,271 · TypeScript · 2026-12-22T15:53:28Z  
 > [GitHub](https://github.com/ZToolsCenter/ZTools)  
 > `#App Launcher` `#Cross-Platform` `#Efficiency Tool` `#Plugin System` 
 > ZTools is a high-performance, extensible application launcher and plugin platform for macOS and Windows. Inspired by uTools, it features pinyin search and regex matching for instant app launching, a complete plugin system supporting UI and headless plugins, clipboard management, multiple themes, and auto-updates. Built with Electron 38.5, Node 22.20, and LMDB for optimal performance.
@@ -558,7 +558,7 @@
 ## idawnlight/ShichiZip
 
 > [!info]
-> ⭐ 1,017 · Swift · 2026-12-21T11:46:57Z  
+> ⭐ 1,019 · Swift · 2026-12-22T13:00:44Z  
 > [GitHub](https://github.com/idawnlight/ShichiZip)  
 > `#Compression Tool` `#Cross-platform` `#Zig Language` `#桌面应用` 
 > ShichiZip is a 7-Zip derivative for macOS, built with Zig language for optimal performance. It supports both standard 7-Zip and Zstandard compression variants, offering macOS users a lightweight open-source alternative for archive extraction and creation.
@@ -568,7 +568,7 @@
 ## ccbkkb/MicroWARP
 
 > [!info]
-> ⭐ 1,483 · Shell · 2026-12-21T20:03:50Z  
+> ⭐ 1,482 · Shell · 2026-12-22T05:57:24Z  
 > [GitHub](https://github.com/ccbkkb/MicroWARP)  
 > `#Lightweight Docker` `#Network Proxy` `#SOCKS5 Proxy` `#WireGuard` `#alpine` `#bypass-dpi` `#cloudflare` `#cloudflare-warp` `#docker` `#lightweight` `#proxy` `#socks5` `#warp` `#wireguard` `#zero-trust` 
 > An ultra-lightweight Cloudflare WARP SOCKS5 proxy using kernel-level WireGuard and pure C microsocks engine. Achieves 800KB RAM usage with 9MB image size by eliminating the warp-cli daemon overhead. Features near-zero CPU overhead via native Linux wg0 interface, Tailscale compatibility, and multi-arch support for API routing and privacy egress scenarios.
@@ -578,7 +578,7 @@
 ## gsd-build/get-shit-done
 
 > [!info]
-> ⭐ 64,020 · JavaScript · 2026-12-21T23:45:27Z  
+> ⭐ 64,014 · JavaScript · 2026-12-22T18:13:46Z  
 > [GitHub](https://github.com/gsd-build/get-shit-done)  
 > `#AI Coding Assistant` `#Context Engineering` `#Meta-Prompting` `#Spec-Driven Dev` `#claude-code` `#context-engineering` `#meta-prompting` `#spec-driven-development` 
 > GSD is a lightweight meta-prompting, context engineering and spec-driven development system for AI coding assistants. It solves context rot — the quality degradation when AI fills its context window. Supports Claude Code, Cursor, Windsurf, and 10+ other tools. Ideal for solo developers who want to specify what they need and have AI build it without enterprise ceremony.
@@ -588,7 +588,7 @@
 ## obra/superpowers
 
 > [!info]
-> ⭐ 341,843 · Shell · 2026-12-22T00:41:18Z  
+> ⭐ 342,347 · Shell · 2026-12-22T22:57:02Z  
 > [GitHub](https://github.com/obra/superpowers)  
 > `#AI Agents` `#AI Coding Assistant` `#Multi-IDE Integration` `#Software Development Methodology` `#ai` `#brainstorming` `#coding` `#obra` `#sdlc` `#skills` `#subagent-driven-development` `#superpowers` 
 > Superpowers is an agentic skills framework and software development methodology that guides coding agents through brainstorming, design validation, task breakdown, and subagent-driven development. It enforces TDD, YAGNI, and DRY principles with automatic skill triggering, supporting Claude Code, Cursor, GitHub Copilot, and other major AI IDEs for hours of autonomous, plan-aligned coding.
@@ -598,7 +598,7 @@
 ## nashsu/AutoCLI
 
 > [!info]
-> ⭐ 3,044 · Rust · 2026-12-21T17:41:11Z  
+> ⭐ 3,044 · Rust · 2026-12-22T18:00:29Z  
 > [GitHub](https://github.com/nashsu/AutoCLI)  
 > `#AI 智能体` `#CLI Tool` `#Performance Optimization` `#网页爬虫` 
 > AutoCLI is a blazing-fast, memory-safe CLI tool written in Rust that fetches data from any website with a single command. Supports 55+ platforms including Twitter, Reddit, YouTube, and Zhihu. Features browser session reuse, YAML declarative pipelines, and AI-powered adapter generation. Delivers 12x faster performance than Node.js with just a 4.7MB static binary and zero runtime dependencies.
@@ -628,7 +628,7 @@
 ## 0xSero/litter
 
 > [!info]
-> ⭐ 2,551 · Rust · 2026-12-21T04:17:42Z  
+> ⭐ 2,552 · Rust · 2026-12-22T14:44:48Z  
 > [GitHub](https://github.com/0xSero/litter)  
 > `#AI Agents` `#Cross-Platform` `#Mobile Development` `#Rust` 
 > Litter is a native cross-platform mobile app providing iOS and Android clients for OpenAI Codex. It connects to local or remote servers to manage AI coding sessions with real-time voice, generative UI, and Apple Watch support. Built with Rust core via UniFFI bindings, keeping Swift/Kotlin UI layers thin for mobile AI coding workflows.
@@ -637,7 +637,7 @@
 ## jundot/omlx
 
 > [!info]
-> ⭐ 26,099 · Python · 2026-12-22T00:25:47Z  
+> ⭐ 26,138 · Python · 2026-12-22T22:18:24Z  
 > [GitHub](https://github.com/jundot/omlx) · [Website](https://omlx.ai)  
 > `#Apple Silicon` `#KV Caching` `#LLM Inference` `#Local Deployment` `#apple-silicon` `#inference-server` `#llm` `#macos` `#mlx` `#openai-api` 
 > oMLX is an LLM inference server optimized for Apple Silicon, featuring continuous batching and tiered KV caching across memory and SSD tiers. Managed via macOS menu bar or CLI, it supports OpenAI-compatible API for running open-source models like Llama, enabling low-latency local AI inference for developers.
@@ -666,7 +666,7 @@
 ## SurgeDM/Surge
 
 > [!info]
-> ⭐ 3,676 · Go · 2026-12-21T22:56:25Z  
+> ⭐ 3,678 · Go · 2026-12-22T08:10:39Z  
 > [GitHub](https://github.com/SurgeDM/Surge) · [Website](https://surgedm.github.io)  
 > `#File Download` `#Go` `#Multi-threading` `#Terminal App` `#cli` `#download-manager` `#downloader` `#go` `#golang` `#hacktoberfest` `#poweruser` `#terminal` `#tui` 
 > A blazing fast TUI download manager built in Go, featuring multi-threaded parallel downloads (up to 32 connections), multiple mirror support, daemon-based architecture, and a beautiful terminal UI built with Bubble Tea for power users.
@@ -686,7 +686,7 @@
 ## gaboolic/rime-frost
 
 > [!info]
-> ⭐ 3,929 · Python · 2026-12-21T21:44:38Z  
+> ⭐ 3,938 · Python · 2026-12-22T15:32:18Z  
 > [GitHub](https://github.com/gaboolic/rime-frost) · [Website](https://github.com/gaboolic/moqi-im-windows)  
 > `#Chinese Input Method` `#Cross-Platform` `#Pinyin Input` `#Rime Lexicon` 
 > White Frost Pinyin is a high-quality Chinese input lexicon for Rime framework, trained on 745M characters of corpus to recalculate word frequencies. It supports full pinyin and multiple double pinyin schemes. Features include auxiliary codes, symbols, date calculation, and cross-platform support. Language models enable intelligent sentence input. Benchmarks show it surpasses commercial input methods in accuracy.
@@ -706,7 +706,7 @@
 ## caigg188/LDStatusPro
 
 > [!info]
-> ⭐ 1,306 · Vue · 2026-12-21T01:46:00Z  
+> ⭐ 1,309 · Vue · 2026-12-22T17:03:56Z  
 > [GitHub](https://github.com/caigg188/LDStatusPro) · [Website](https://ldspro.qzz.io/)  
 > `#Cloud Sync` `#Community Tool` `#数据可视化` `#浏览器插件` 
 > LDStatus Pro is a powerful community enhancement tool for Linux.do, featuring trust level tracking, reading time statistics, cloud sync, and leaderboards. It supports multiple sites with OAuth authentication, glassmorphism UI, AI-powered post summarization, CDK management, and cross-device data synchronization across all platforms.
@@ -716,7 +716,7 @@
 ## cmj2002/warp-docker
 
 > [!info]
-> ⭐ 1,068 · Shell · 2026-12-21T16:11:10Z  
+> ⭐ 1,068 · Shell · 2026-12-22T05:57:21Z  
 > [GitHub](https://github.com/cmj2002/warp-docker)  
 > `#Networking` `#SOCKS5 Proxy` `#容器化` 
 > A Docker solution for running Cloudflare WARP client in containers. It integrates WARP with GOST proxy to provide SOCKS5/HTTP proxy services, supporting WARP+ license and NAT mode. Ideal for network optimization, privacy protection, and cross-border access scenarios with easy configuration.
@@ -726,7 +726,7 @@
 ## hoochanlon/Free-NTFS-for-Mac
 
 > [!info]
-> ⭐ 2,572 · Swift · 2026-12-21T16:39:45Z  
+> ⭐ 2,573 · Swift · 2026-12-22T22:55:53Z  
 > [GitHub](https://github.com/hoochanlon/Free-NTFS-for-Mac) · [Website](https://hoochanlon.github.io/Free-NTFS-for-Mac)  
 > `#Cross-Platform` `#File System` `#Open Source` `#System Utility` `#m1` `#macfuse` `#macntfs` `#nigate` `#ntfs` `#ntfs-3g` `#ntfs-write` `#ntfsformac` `#ntfstool` 
 > Nigate is an open-source NTFS utility for Mac with an Electron-based GUI. It supports all Mac models (Apple Silicon & Intel), offering real-time NTFS device detection, one-click read-write mounting, and intelligent auto-mount skipping manually set read-only devices. Features status monitoring, operation logs, sleep prevention, and Ninja Tools script chain. Note: GUI app requires editors with Atomic Write support (e.g., VS Code) for in-place file editing.
@@ -746,7 +746,7 @@
 ## zufuliu/notepad4
 
 > [!info]
-> ⭐ 5,195 · C++ · 2026-12-21T14:17:21Z  
+> ⭐ 5,195 · C++ · 2026-12-22T16:02:25Z  
 > [GitHub](https://github.com/zufuliu/notepad4)  
 > `#Auto-completion` `#Code Editor` `#Cross-platform` `#Syntax Highlighting` `#arm64` `#dark-theme` `#editor` `#matepath` `#metapath` `#noteoad2` `#notepad2-mod` `#notepad4` `#scintilla` `#syntax-highlighting` 
 > Notepad4 is a lightweight Scintilla-based text editor for Windows, featuring syntax highlighting, code folding, auto-completion, and API lists for 50+ programming languages. Rewritten in modern C++ from Notepad2, bundled with matepath file browser plugin, ideal for developers.
@@ -756,7 +756,7 @@
 ## koreader/koreader
 
 > [!info]
-> ⭐ 31,964 · Lua · 2026-12-22T00:34:49Z  
+> ⭐ 31,974 · Lua · 2026-12-22T23:11:02Z  
 > [GitHub](https://github.com/koreader/koreader) · [Website](http://koreader.rocks/)  
 > `#Cross-Platform` `#Document Formats` `#E-Ink Optimization` `#Ebook Reader` `#cbz` `#djvu` `#djvu-reflow` `#ebook` `#ebook-reader` `#eink` `#epub` `#ereader` `#fb2` `#kindle` `#kobo` `#luajit` `#opds` `#pdf` `#pdf-reflow` `#pocketbook` `#reader` `#reflow` `#remarkable-tablet` `#ubuntu-touch` 
 > KOReader is an open-source document viewer optimized for e-ink devices, supporting dozens of formats including PDF, EPUB, DjVu and more. It runs cross-platform on Kindle, Kobo, PocketBook, Android and Linux with multilingual UI, dictionary lookup, RSS feeds and WiFi file transfer. Performance optimized for e-ink achieves over 50% faster page turns.
@@ -776,7 +776,7 @@
 ## catcat-blog/NetMirror
 
 > [!info]
-> ⭐ 291 · Vue · 2026-12-19T18:59:23Z  
+> ⭐ 290 · Vue · 2026-12-22T10:12:43Z  
 > [GitHub](https://github.com/catcat-blog/NetMirror)  
 > `#Auto-deployment` `#Distributed Architecture` `#Network Diagnostics` `#容器化` `#lg` `#looking-glass` 
 > NetMirror is a modern Looking-glass server featuring Panel+Agent distributed architecture for network diagnostics deployment. It provides essential tools including Ping, iPerf3, MTR, Traceroute, and Speedtest with real-time traffic monitoring and interactive shell diagnostics. The web panel built with Vue.js and Tailwind CSS offers a clean responsive interface, while token-based deployment enables one-click agent registration and auto-discovery across distributed nodes.
@@ -796,7 +796,7 @@
 ## freeok/so-novel
 
 > [!info]
-> ⭐ 9,376 · Java · 2026-12-21T14:28:16Z  
+> ⭐ 9,386 · Java · 2026-12-22T14:29:40Z  
 > [GitHub](https://github.com/freeok/so-novel)  
 > `#Automation Tool` `#Ebook Creation` `#Multi-format Export` `#Web Scraper` `#cli` `#content-export` `#document-parser` `#ebook` `#novel` `#offline-reader` `#tui` 
 > So Novel is a Java-based web novel download and format conversion tool that extracts content from novel websites and exports to EPUB, TXT, PDF and other e-book formats. Offers TUI, WebUI, and CLI interfaces with cross-platform support including Docker deployment, ideal for web fiction harvesting and e-book creation.
@@ -836,7 +836,7 @@
 ## kingToolbox/WindTerm
 
 > [!info]
-> ⭐ 32,895 · C · 2026-12-21T14:35:52Z  
+> ⭐ 32,902 · C · 2026-12-22T20:22:47Z  
 > [GitHub](https://github.com/kingToolbox/WindTerm) · [Website](https://kingtoolbox.github.io)  
 > `#Cross-platform` `#SSH Client` `#Terminal Tool` `#运维自动化` `#bash` `#client` `#cmd` `#linux` `#mac` `#powershell` `#serial` `#sftp` `#shell` `#ssh` `#telnet` `#terminal` `#tmux` `#windows` `#wsl` `#x11` `#xmodem` `#xterm` `#ymodem` `#zmodem` 
 > WindTerm is a professional cross-platform terminal client supporting SSH/Sftp/Shell/Telnet/Tmux/Serial protocols. Built with high-performance C architecture, it features SSH ControlMaster, port forwarding, X11 forwarding, tmux integration, and built-in SFTP/SCP client. Offers auto-completion, focus mode, and free type mode. Free under Apache-2.0 license, ideal for DevOps and server management.
@@ -846,7 +846,7 @@
 ## xiaye13579/BBLL
 
 > [!info]
-> ⭐ 17,493 · N/A · 2026-12-22T00:43:46Z  
+> ⭐ 17,494 · N/A · 2026-12-22T22:10:21Z  
 > [GitHub](https://github.com/xiaye13579/BBLL)  
 > `#API Integration` `#Android TV` `#Cross-Platform` `#Video Streaming` `#android` `#apk` `#bilibili` `#bilibili-client` `#bilibili-tv` `#tv` 
 > BBLL is an open-source third-party Bilibili client that encapsulates Bilibili's official API to provide video playback and channel browsing. Supports both Android TV and mobile platforms with compatibility from Android 4.4 onward, featuring TV-specific controls like remote fast-forward. Clean and ad-free, ideal for learning and daily viewing.
@@ -866,7 +866,7 @@
 ## LC044/WeChatMsg
 
 > [!info]
-> ⭐ 42,379 · N/A · 2026-12-21T18:20:30Z  
+> ⭐ 42,377 · N/A · 2026-12-22T18:24:06Z  
 > [GitHub](https://github.com/LC044/WeChatMsg)  
 > `#Chat History Backup` `#Local Storage` `#WeChat Data Export` `#数据可视化` `#chatgpt` `#llms` `#pyqt` `#wechat` 
 > A WeChat message export tool that parses PC WeChat database locally, enabling users to export chat history (text, images, videos). Emphasizes data sovereignty - your data belongs to you. Features include generating personal and dual-person annual reports, suitable for personal data backup and memory preservation.
@@ -875,7 +875,7 @@
 ## vastsa/FileCodeBox
 
 > [!info]
-> ⭐ 8,889 · Python · 2026-12-22T00:22:10Z  
+> ⭐ 8,890 · Python · 2026-12-22T08:12:12Z  
 > [GitHub](https://github.com/vastsa/FileCodeBox) · [Website](https://fcb-docs.aiuo.net/)  
 > `#Anonymous Transfer` `#File Sharing` `#Lightweight Tool` `#Temporary Storage` `#anonymous` `#fastapi` `#filecodebox` `#mcp` `#python` `#tool` `#vue` 
 > FileCodeBox is a lightweight anonymous file sharing tool mimicking express lockers—recipients retrieve files/text via passcodes without registration. Built on FastAPI + Vue3 with Docker one-click deployment, it supports drag-drop uploads, batch sharing, and auto-expiration. Ideal for temporary transfers, code snippets, and cross-device sync.
@@ -905,7 +905,7 @@
 ## louislam/uptime-kuma
 
 > [!info]
-> ⭐ 95,793 · JavaScript · 2026-12-22T00:27:43Z  
+> ⭐ 95,849 · JavaScript · 2026-12-22T21:56:41Z  
 > [GitHub](https://github.com/louislam/uptime-kuma) · [Website](https://uptime.kuma.pet)  
 > `#DevOps Automation` `#Infrastructure Monitoring` `#Self-Hosted` `#容器化` `#docker` `#monitor` `#monitoring` `#responsive` `#self-hosted` `#selfhosted` `#single-page-app` `#socket-io` `#uptime` `#uptime-monitoring` `#webapp` `#websocket` 
 > Uptime Kuma is an open-source self-hosted monitoring tool supporting HTTP/TCP/ping/DNS/container protocols with 20-second checks. Features a reactive dashboard, 90+ notification integrations, multi-language UI, and Docker deployment. Ideal for personal and SMB infrastructure monitoring.
@@ -925,7 +925,7 @@
 ## LinShengwzp/source-reader
 
 > [!info]
-> ⭐ 69 · Dart · 2026-10-26T07:02:58Z  
+> ⭐ 68 · Dart · 2026-12-22T12:38:40Z  
 > [GitHub](https://github.com/LinShengwzp/source-reader)  
 > `#Book Source` `#Cross-Platform` `#Novel Reader` `#桌面应用` 
 > A desktop novel reader application built with Tauri, Vue 3, and TypeScript. It supports book source management and provides a cross-platform reading experience. The backend is written in Rust, while the frontend uses Vue 3 for a modern interface, with data stored in SQLite database.
@@ -945,7 +945,7 @@
 ## gkd-kit/gkd
 
 > [!info]
-> ⭐ 46,689 · Kotlin · 2026-12-22T00:25:43Z  
+> ⭐ 46,724 · Kotlin · 2026-12-22T22:31:23Z  
 > [GitHub](https://github.com/gkd-kit/gkd) · [Website](https://gkd.li)  
 > `#Accessibility Service` `#Mobile Automation` `#Rule Subscription` `#UI Selector` `#accessibility` `#android` `#auto` `#click` `#compose` `#compose-multiplatform` `#jetpack-compose` `#kotlin` `#kotlin-js` `#kotlin-multiplatform` `#webassembly` 
 > GKD is an Android automation app leveraging Accessibility Service for screen tapping through advanced CSS-like selectors. It supports subscription rules for remote configuration, enabling users to define actions that trigger on specific UI states, greatly simplifying repetitive mobile tasks.
@@ -955,7 +955,7 @@
 ## Archeb/opentrace
 
 > [!info]
-> ⭐ 4,556 · C# · 2026-12-21T16:43:15Z  
+> ⭐ 4,574 · C# · 2026-12-22T14:56:44Z  
 > [GitHub](https://github.com/Archeb/opentrace) · [Website](https://opentrace.app)  
 > `#Cross-platform` `#Network Diagnostics` `#Route Tracing` `#Visualized Tool` `#network` `#network-analysis` `#traceroute` `#utility` 
 > OpenTrace is an open-source visualized route tracing tool powered by NextTrace backend. It offers cross-platform native GUI (WPF/GTK/Cocoa) with MTR functionality, multi-language support, custom DNS resolvers, and local MMDB database. Both CLI and GUI modes available, ideal for network diagnostics and troubleshooting.
@@ -965,7 +965,7 @@
 ## nxtrace/NTrace-core
 
 > [!info]
-> ⭐ 8,438 · Go · 2026-12-22T00:34:46Z  
+> ⭐ 8,442 · Go · 2026-12-22T14:51:15Z  
 > [GitHub](https://github.com/nxtrace/NTrace-core) · [Website](https://www.nxtrace.org)  
 > `#Go/Golang` `#Network Diagnostics` `#Route Tracking` `#Visualization` `#api` `#as-path` `#asn-lookup` `#geoip` `#geolocation` `#ip-lookup` `#network-analysis` `#next-trace` `#nexttrace` `#traceroute` `#utility` 
 > NextTrace is an open-source lightweight visual routing tracer built with Golang. As an enhanced traceroute alternative, it delivers intuitive route path visualization and supports Linux/macOS/BSD across multiple platforms via APT repository or one-click installation scripts.
@@ -994,7 +994,7 @@
 ## XIU2/TrackersListCollection
 
 > [!info]
-> ⭐ 32,578 · N/A · 2026-12-21T17:41:31Z  
+> ⭐ 32,578 · N/A · 2026-12-22T20:31:48Z  
 > [GitHub](https://github.com/XIU2/TrackersListCollection) · [Website](https://trackerslist.com)  
 > `#BitTorrent` `#Download Acceleration` `#Network Tools` `#Open Source` `#aria2` `#aria2-format-tracker` `#bittorrent` `#bittorrent-trackers` `#qbittorrent` `#torrent` `#torrent-tracker` `#tracker` `#trackers` `#trackerslist` `#utorrent` 
 > A daily-updated collection of popular BitTorrent trackers that significantly improves BT download speeds. Offers multiple tracker lists (BEST/ALL/HTTP), Aria2 format support, and CDN mirrors for easy integration with clients like qBittorrent and BitComet.
@@ -1074,7 +1074,7 @@
 ## ant-design/ant-design
 
 > [!info]
-> ⭐ 100,692 · TypeScript · 2026-12-22T00:23:23Z  
+> ⭐ 100,719 · TypeScript · 2026-12-22T23:04:21Z  
 > [GitHub](https://github.com/ant-design/ant-design) · [Website](https://ant.design)  
 > `#Design System` `#React` `#TypeScript` `#UI Components` `#ant-design` `#antd` `#design-systems` `#react` `#typescript` `#ui-kit` `#ui-library` 
 > Ant Design is an enterprise-class UI design language and React component library developed by Alibaba. It offers 70+ high-quality React components out of the box, covering forms, tables, navigation and more. Built with TypeScript, it supports theme customization and i18n for 40+ languages, widely used in mid-to-back-office applications.
@@ -1084,7 +1084,7 @@
 ## zu1k/nali
 
 > [!info]
-> ⭐ 4,107 · Go · 2026-12-19T15:40:56Z  
+> ⭐ 4,107 · Go · 2026-12-22T03:53:00Z  
 > [GitHub](https://github.com/zu1k/nali) · [Website](https://github.com/zu1k/nali)  
 > `#CDN Identification` `#IP Geolocation` `#Network Tools` `#Offline Query` `#Pipeline Processing` `#cdn` `#cdn-provider` `#chunzhen` `#cli` `#geoip` `#geoip2` `#golang` `#ip` `#ipip` `#nali` `#nali-cli` `#qqwry` `#qqwry-ip-database` `#zx-ipv6` 
 > A cross-platform offline IP geolocation CLI tool written in Go, supporting both IPv4/IPv6 and CDN provider identification. Integrates seamlessly with commands like dig and nslookup via Unix pipes, supports multiple databases including pure-Q, GeoIP2, IPIP, cross-platform compatible with colorful output.
@@ -1104,7 +1104,7 @@
 ## MustangYM/WeChatExtension-ForMac
 
 > [!info]
-> ⭐ 22,463 · Objective-C · 2026-12-21T10:02:28Z  
+> ⭐ 22,464 · Objective-C · 2026-12-22T09:06:36Z  
 > [GitHub](https://github.com/MustangYM/WeChatExtension-ForMac)  
 > `#Desktop Plugin` `#Social Tools` `#macOS` `#自动化工具` `#alfred` `#macos` `#wechat` `#wechat-macos` `#wechat-plugin` `#weixin-plugin` 
 > A macOS WeChat plugin built with Objective-C, offering message anti-revoke, multi-account login, message forwarding, AI auto-reply, mini-program viewer, and multiple skin modes. Maintained for two years with strong community presence. Note: older versions carry ban risks; use official releases only.
@@ -1114,7 +1114,7 @@
 ## huiyadanli/RevokeMsgPatcher
 
 > [!info]
-> ⭐ 39,744 · C# · 2026-12-21T19:32:45Z  
+> ⭐ 39,758 · C# · 2026-12-22T15:07:25Z  
 > [GitHub](https://github.com/huiyadanli/RevokeMsgPatcher)  
 > `#IM Enhancement` `#Multi-Instance` `#Reverse Engineering` `#Windows Desktop App` `#hex-editor` `#patch` `#pc` `#qq` `#revoke` `#revokemsg` `#tim` `#tool` `#wechat` `#windows` 
 > A Windows desktop utility that patches WeChat/QQ/TIM clients to view revoked messages by modifying DLL files via hex editing. The WeChat version includes multi-instance support. Requires admin privileges, may trigger antivirus alerts, and patches need reapplication after app updates.
@@ -1154,7 +1154,7 @@
 ## danog/MadelineProto
 
 > [!info]
-> ⭐ 3,579 · PHP · 2026-12-20T14:52:59Z  
+> ⭐ 3,580 · PHP · 2026-12-22T17:10:29Z  
 > [GitHub](https://github.com/danog/MadelineProto) · [Website](https://docs.madelineproto.xyz)  
 > `#API Client` `#Async PHP` `#MTProto Protocol` `#Telegram Bot` `#amphp` `#async` `#bot` `#calls` `#easy` `#hacktoberfest` `#inline-bots` `#madelineproto` `#mtproto` `#mtproto-api` `#php` `#proxy` `#secret-chats` `#stickers` `#tdlib` `#tdlib-php` `#telegram` `#telegram-api` `#voip` 
 > An async PHP library for direct Telegram interaction via MTProto protocol. Supports both user accounts and bot tokens without the official Bot API. Provides messaging, channel management, file handling, and story downloads for building advanced Telegram automation tools and userbots.
@@ -1174,7 +1174,7 @@
 ## JAVClub/core
 
 > [!info]
-> ⭐ 2,865 · JavaScript · 2026-12-21T10:37:00Z  
+> ⭐ 2,866 · JavaScript · 2026-12-22T04:55:39Z  
 > [GitHub](https://github.com/JAVClub/core)  
 > `#Automation Tool` `#Cloud Storage` `#Media Library` `#Online Streaming` `#adult` `#adult-content` `#google-drive` `#japanese` `#jav` `#javbus` `#javiewer` `#magnet` `#porn` `#spider` `#video-streaming` 
 > JAVClub is a comprehensive media resource management system for adult content, featuring automated scraping, downloading, and Google Drive cloud storage with online streaming. It includes a multi-user system with invitation registration, bookmarks, and announcements. Videos are stored in Google Drive to save local space, and supports Docker deployment for easy setup.
@@ -1214,7 +1214,7 @@
 ## BookStackApp/BookStack
 
 > [!info]
-> ⭐ 19,183 · PHP · 2026-12-22T00:34:39Z  
+> ⭐ 19,183 · PHP · 2026-12-22T21:29:02Z  
 > [GitHub](https://github.com/BookStackApp/BookStack) · [Website](https://codeberg.org/bookstack/bookstack)  
 > `#Documentation Platform` `#Knowledge Management` `#Laravel` `#Team Collaboration` `#bookstack` `#documentation` `#laravel` `#php` `#selfhosted` `#wiki` 
 > BookStack is an open-source documentation and wiki platform built with PHP/Laravel, featuring a hierarchical structure of books, chapters, and pages. It offers dual editors (Markdown/WYSIWYG), fine-grained permissions, full-text search, and REST API. Emphasizing an opinionated, out-of-the-box experience, it's ideal for team knowledge management, technical documentation, and internal collaboration.
@@ -1254,7 +1254,7 @@
 ## any86/any-rule
 
 > [!info]
-> ⭐ 8,618 · TypeScript · 2026-12-20T05:19:45Z  
+> ⭐ 8,616 · TypeScript · 2026-12-22T09:37:10Z  
 > [GitHub](https://github.com/any86/any-rule) · [Website](https://any-rule.vercel.app/)  
 > `#Cross-platform` `#Developer Tools` `#Productivity` `#Regex Patterns` `#awsome` `#express` `#regex` `#regexp` `#zheng-ze` 
 > An open-source collection of 84 common regex patterns, available across Web, VSCode, IntelliJ IDEA, and Alfred Workflow. Offers keyword search, context menu, and shortcut commands, plus visual regex explanation for learning. An essential tool for developers working with regular expressions.
@@ -1264,7 +1264,7 @@
 ## xiandanin/magnetW
 
 > [!info]
-> ⭐ 11,202 · JavaScript · 2026-12-21T13:13:13Z  
+> ⭐ 11,200 · JavaScript · 2026-12-22T04:18:54Z  
 > [GitHub](https://github.com/xiandanin/magnetW)  
 > `#Cross-platform` `#Magnet Search` `#Web Scraper` `#桌面应用` `#electron` `#electron-vue` `#vue` 
 > magnetW is a cross-platform magnet search engine desktop client supporting Windows, macOS, and Linux. It aggregates multiple sites for magnet search. The project is discontinued and provided for technical exchange only, open-source and ad-free.
@@ -1294,7 +1294,7 @@
 ## gxtrobot/bustag
 
 > [!info]
-> ⭐ 3,796 · JavaScript · 2026-12-21T09:39:40Z  
+> ⭐ 3,795 · JavaScript · 2026-12-22T01:32:44Z  
 > [GitHub](https://github.com/gxtrobot/bustag)  
 > `#Async Spider` `#Automation Tool` `#Content Recommendation` `#机器学习` 
 > A machine learning-based recommendation system that automatically crawches adult content, allows user tagging for training personalized models, and predicts preferences to filter unwanted content. Features async spider, web UI, model training, and Docker deployment.
@@ -1304,7 +1304,7 @@
 ## ma6254/FictionDown
 
 > [!info]
-> ⭐ 1,087 · Go · 2026-12-19T09:13:19Z  
+> ⭐ 1,088 · Go · 2026-12-22T13:53:17Z  
 > [GitHub](https://github.com/ma6254/FictionDown)  
 > `#Automation Tool` `#Go` `#Multi-format Export` `#Web Crawler` `#biquge` `#crawler` `#fiction` `#golang` `#novels` `#qidian` `#spider` 
 > FictionDown is a command-line novel scraping tool written in Go, supporting batch download from sites like Qidian and Biquge with multi-format export (txt/epub/markdown), built-in ad filtering, breakpoint resume, and cross-site content calibration.
@@ -1314,7 +1314,7 @@
 ## ngosang/trackerslist
 
 > [!info]
-> ⭐ 56,073 · N/A · 2026-12-21T22:26:07Z  
+> ⭐ 56,084 · N/A · 2026-12-22T22:36:27Z  
 > [GitHub](https://github.com/ngosang/trackerslist) · [Website](https://ngosang.github.io/trackerslist/)  
 > `#BitTorrent` `#P2P Networking` `#自动化工具` `#bittorrent` `#bittorrent-tracker` `#bittorrent-trackers` `#http` `#list` `#lists` `#public-tracker` `#public-trackers` `#torrent` `#tracker` `#trackers` `#trackerslist` `#udp` `#webtorrent` `#ws` 
 > Maintains 93 automatically verified public BitTorrent trackers with daily updates and deduplication. Supports HTTP/HTTPS/UDP/WebSocket protocols, offering optimized lists by performance. Includes IP-based versions to bypass DNS issues.
@@ -1344,7 +1344,7 @@
 ## telegram-sms/telegram-sms
 
 > [!info]
-> ⭐ 1,977 · Kotlin · 2026-12-21T15:50:05Z  
+> ⭐ 1,976 · Kotlin · 2026-12-22T08:42:20Z  
 > [GitHub](https://github.com/telegram-sms/telegram-sms) · [Website](https://telegram-sms.com)  
 > `#Android App` `#Message Push` `#Notification Tool` `#Telegram Bot` `#android` `#phone` `#sms` `#telegram` `#telegram-bot` 
 > A lightweight SMS forwarding robot for Android that pushes received messages, call notifications, and battery status to Telegram in real-time. Supports remote command control and multi-channel forwarding like Bark, Pushdeer, and Gotify. Compatible with Android 5.1+.
@@ -1424,7 +1424,7 @@
 ## outline/outline
 
 > [!info]
-> ⭐ 41,624 · TypeScript · 2026-12-22T00:24:29Z  
+> ⭐ 41,657 · TypeScript · 2026-12-22T18:28:24Z  
 > [GitHub](https://github.com/outline/outline) · [Website](https://www.getoutline.com)  
 > `#Full-stack` `#Knowledge Base` `#Real-time Collaboration` `#docker` `#javascript` `#mobx` `#nodejs` `#react` `#slack` `#wiki` 
 > Outline is a real-time collaborative knowledge base for teams, featuring Markdown support, powerful search, and access control. Built with React and Node.js, it supports self-hosting or cloud deployment, ideal for enterprise documentation and knowledge management.
@@ -1454,7 +1454,7 @@
 ## 1265578519/ShanaEncoder
 
 > [!info]
-> ⭐ 2,686 · N/A · 2026-12-21T02:06:38Z  
+> ⭐ 2,687 · N/A · 2026-12-22T15:50:45Z  
 > [GitHub](https://github.com/1265578519/ShanaEncoder) · [Website](http://bbs.itzmx.com/thread-7413-1-1.html)  
 > `#GPU Acceleration` `#Multimedia Processing` `#Video Compression` `#Video Encoding` 
 > ShanaEncoder is a professional video encoding tool supporting simultaneous CPU and GPU acceleration for efficient compression. Recommended by Bilibili, it delivers excellent encoding speed while maintaining high visual quality. With support for multiple codecs and batch processing, it's ideal for content creators and video professionals seeking optimal balance between quality and performance.
@@ -1464,7 +1464,7 @@
 ## welliamcao/VManagePlatform
 
 > [!info]
-> ⭐ 656 · Python · 2026-12-12T02:46:52Z  
+> ⭐ 657 · Python · 2026-12-22T00:53:17Z  
 > [GitHub](https://github.com/welliamcao/VManagePlatform)  
 > `#Access Control` `#Infrastructure` `#Virtualization` `#自动化工具` `#kvm` `#kvmwebui` `#libvirt` 
 > A comprehensive KVM virtualization management platform built with Django and Celery, offering full lifecycle management for virtual machines including resource monitoring, storage pool management, network control with OpenVSwitch/SDN support, and Web Console access. Designed for enterprise-level virtualization infrastructure operations.
@@ -1504,7 +1504,7 @@
 ## netdata/netdata
 
 > [!info]
-> ⭐ 81,981 · Go · 2026-12-22T00:19:34Z  
+> ⭐ 82,015 · Go · 2026-12-22T20:56:03Z  
 > [GitHub](https://github.com/netdata/netdata) · [Website](https://www.netdata.cloud)  
 > `#Cross-platform` `#Full-stack Observability` `#Infrastructure Monitoring` `#Real-time Monitoring` `#ai` `#anomaly-detection` `#dashboard` `#data-visualization` `#database` `#devops` `#docker` `#grafana` `#kubernetes` `#linux` `#mcp` `#monitoring` `#mysql` `#netdata` `#observability` `#opentelemetry` `#postgresql` `#prometheus` `#self-hosted` `#sysadmin` 
 > Netdata is an open-source real-time infrastructure monitoring platform supporting Linux, macOS, FreeBSD, and Windows. It excels at collecting metrics every second with an AI-powered analysis engine for instant fault detection and alerting. With millions of users and Docker pulls, it's the preferred lightweight solution for operations teams seeking full-stack observability.
@@ -1514,7 +1514,7 @@
 ## ginuerzh/gost
 
 > [!info]
-> ⭐ 18,296 · Go · 2026-12-21T14:36:21Z  
+> ⭐ 18,297 · Go · 2026-12-22T15:09:12Z  
 > [GitHub](https://github.com/ginuerzh/gost)  
 > `#Go Language` `#Load Balancing` `#Network Proxy` `#Port Forwarding` `#dns` `#go` `#golang` `#http2` `#kcp` `#obfs4` `#quic` `#shadowsocks` `#sni` `#socks5` `#ssh` `#tls` `#tunnel` `#tuntap` `#udp` 
 > GO Simple Tunnel is a lightweight security tunnel written in Go, supporting multiple proxy protocols including HTTP/HTTPS/HTTP2/SOCKS4/SOCKS5/Shadowsocks. It enables local/remote TCP/UDP port forwarding, multi-hop proxy chains, load balancing, and route control with advanced features like DNS proxy and TUN/TAP support.
@@ -1534,7 +1534,7 @@
 ## rclone/rclone
 
 > [!info]
-> ⭐ 61,839 · Go · 2026-12-22T00:30:54Z  
+> ⭐ 61,885 · Go · 2026-12-22T22:36:32Z  
 > [GitHub](https://github.com/rclone/rclone) · [Website](https://rclone.org)  
 > `#CLI Tool` `#Cloud Storage` `#Cross-Platform` `#Data Synchronization` `#azure-blob` `#azure-blob-storage` `#azure-files` `#backblaze-b2` `#cloud-storage` `#dropbox` `#encryption` `#ftp` `#fuse-filesystem` `#go` `#golang` `#google-cloud-storage` `#google-drive` `#onedrive` `#openstack-swift` `#rclone` `#s3` `#sftp` `#sync` `#webdav` 
 > Rclone, described as "rsync for cloud storage", is a Go-written CLI tool for syncing files to/from 70+ cloud providers. It offers bidirectional sync, encryption, caching, and mounting capabilities across platforms, widely used for backup, migration, and multi-cloud management.
@@ -1554,7 +1554,7 @@
 ## jpillora/cloud-torrent
 
 > [!info]
-> ⭐ 6,249 · Go · 2026-12-21T17:53:38Z  
+> ⭐ 6,248 · Go · 2026-12-22T23:05:50Z  
 > [GitHub](https://github.com/jpillora/cloud-torrent)  
 > `#Torrent Client` `#Web Interface` `#容器化` `#私有化部署` `#cloud` `#golang` `#self-hosted` `#torrent` `#torrent-client` 
 > Cloud Torrent is a self-hosted remote torrent client written in Go. It enables users to start torrents remotely, downloading files to the server's local disk, accessible or streamable via HTTP. Features include single binary deployment, Docker support, cross-platform compatibility, real-time updates, and mobile-friendly interface, ideal for private deployment on NAS or VPS.
@@ -1624,7 +1624,7 @@
 ## librespeed/speedtest
 
 > [!info]
-> ⭐ 15,394 · JavaScript · 2026-12-21T15:26:32Z  
+> ⭐ 15,400 · JavaScript · 2026-12-22T19:02:59Z  
 > [GitHub](https://github.com/librespeed/speedtest) · [Website](https://librespeed.org)  
 > `#Cross-platform` `#Network Utility` `#Performance Monitoring` `#私有化部署` `#hacktoberfest` `#html5-speedtest` `#internet-speed` `#internet-speed-checker` `#librespeed` `#php` `#speedtest` `#web-worker` `#xhr` 
 > LibreSpeed is a lightweight self-hosted speed test solution built with pure JavaScript, requiring no Flash or Java. It measures download, upload, ping, and jitter with optional ISP info and telemetry. Cross-browser compatible (IE11+), mobile-friendly, supporting multiple backend languages including PHP, Go, and Rust with Docker deployment.
@@ -1634,7 +1634,7 @@
 ## h2y/Shadowrocket-ADBlock-Rules
 
 > [!info]
-> ⭐ 16,739 · Python · 2026-12-21T18:14:26Z  
+> ⭐ 16,738 · Python · 2026-12-22T11:44:46Z  
 > [GitHub](https://github.com/h2y/Shadowrocket-ADBlock-Rules) · [Website](https://github.com/h2y/Shadowrocket-ADBlock-Rules/blob/master/readme.md)  
 > `#Ad Blocking` `#GFW Rules` `#Traffic Routing` `#iOS Proxy Tool` `#gfw` `#proxy` `#shadowrocket` `#shadowsocks` `#shadowsocksr` `#ssr` `#surge` 
 > A comprehensive rule set for iOS Shadowrocket with ad-blocking. Auto-converts GFWList and integrates EasyList for ad filtering. Offers multiple routing modes including blacklist, whitelist, and geographic splitting. While the project is no longer maintained, rules remain functional.
@@ -1694,7 +1694,7 @@
 ## xluohome/phonedata
 
 > [!info]
-> ⭐ 2,222 · Go · 2026-12-21T11:39:44Z  
+> ⭐ 2,223 · Go · 2026-12-22T07:39:35Z  
 > [GitHub](https://github.com/xluohome/phonedata) · [Website](https://github.com/xluohome/phonedata)  
 > `#Binary Search` `#Data Query` `#Go Language` `#Phone Lookup` `#golang` `#java` `#phonenumber` `#php` `#python` 
 > A Go-based Chinese mobile phone number location lookup database using binary search algorithm for efficient queries. With approximately 4.5MB data file containing nearly 500,000 phone segment records, it enables instant retrieval of location info including province, city, zip code, area code and carrier. Achieves impressive 152ns per query performance and is used by notable companies like 360.
@@ -1714,7 +1714,7 @@
 ## 521xueweihan/HelloGitHub
 
 > [!info]
-> ⭐ 196,912 · Python · 2026-12-22T00:42:23Z  
+> ⭐ 197,215 · Python · 2026-12-22T22:53:29Z  
 > [GitHub](https://github.com/521xueweihan/HelloGitHub) · [Website](https://hellogithub.com)  
 > `#Content Curation` `#Open Source Community` `#Programming Learning` `#Tech Newsletter` `#awesome` `#github` `#hellogithub` `#python` 
 > HelloGitHub is an open source project discovery platform that publishes monthly Chinese newsletters on the 28th, curating interesting and entry-level projects, books, and practical examples from GitHub. It helps developers discover quality open source projects through engaging, beginner-friendly recommendations, lowering the barrier to open source learning and fostering programming interest.
@@ -1724,7 +1724,7 @@
 ## ossrs/srs
 
 > [!info]
-> ⭐ 29,537 · C++ · 2026-12-21T20:10:57Z  
+> ⭐ 29,536 · C++ · 2026-12-22T02:44:10Z  
 > [GitHub](https://github.com/ossrs/srs) · [Website](https://ossrs.io)  
 > `#Live Streaming` `#Media Server` `#RTMP` `#WebRTC` `#ai-driven` `#audio` `#c-plus-plus` `#dash` `#hevc` `#hls` `#live` `#live-streaming` `#low-latency` `#media-server` `#multimedia` `#prometheus-exporter` `#rtmp` `#server-side` `#srt` `#streaming` `#video` `#video-conferencing` `#video-streaming` `#webrtc` 
 > SRS is an open-source real-time video server supporting RTMP, WebRTC, HLS, HTTP-FLV, SRT and other streaming protocols for live streaming, surveillance and video conferencing. It supports H.264/H.265/AV1 codecs with cross-platform deployment and Docker support, ideal for scalable streaming services.
@@ -1832,7 +1832,7 @@
 ## guzzle/guzzle
 
 > [!info]
-> ⭐ 23,447 · PHP · 2026-12-21T19:34:02Z  
+> ⭐ 23,445 · PHP · 2026-12-22T19:01:27Z  
 > [GitHub](https://github.com/guzzle/guzzle)  
 > `#HTTP Client` `#PHP` `#PSR-7 Standard` `#Web Development` `#curl` `#guzzle` `#http-client` `#httpclient` `#php` `#psr-7` `#requests` `#webservices` 
 > Guzzle is PHP's most established HTTP client library, offering a clean interface for sending HTTP requests with both synchronous and asynchronous support. Compliant with PSR-7 and PSR-18 standards, it decouples transport layers while providing a middleware system for extensible client behavior. Installable via Composer, it is widely used for API consumption, inter-service communication, and web data extraction.
